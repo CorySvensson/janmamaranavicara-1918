@@ -94,14 +94,19 @@
   "n": 7,
   "printed_number": null,
   "kind": "prose",
-  "deva": "इत्थं सर्वशक्तियोगेऽपि आ-भिमुख्याभिः शक्तिभिरुपचर्यते, स च भग-वान् स्वातन्त्र्यशक्तिमहिम्ना स्वात्मानं संकुचि-तमिव आभासयन् ‘अणुः’ इति उच्यते ।",
+  "deva": "इत्थं सर्वशक्तियोगेऽपि आ-भिर्मुख्याभिः शक्तिभिरुपचर्यते, स च भग-वान् स्वातन्त्र्यशक्तिमहिम्ना स्वात्मानं संकुचि-तमिव आभासयन् ‘अणुः’ इति उच्यते ।",
   "scan_page": [
    21
   ],
   "printed_page": "२",
   "uncertain": [],
-  "notes": [],
-  "footnotes": []
+  "notes": [
+   "[X] X01: A repha stands over मु (clear at 600 dpi): the print has आभिर्मुख्याभिः (sic: expected आभिमुख्याभिः). Both passes had dropped the repha."
+  ],
+  "footnotes": [],
+  "decisions": [
+   "X01"
+  ]
  },
  {
   "n": 8,
@@ -1635,7 +1640,8 @@
   ],
   "notes": [
    "'मज्जैकार्धं' with reph and anusvāra over ध (crop passA/crops/p31_majja-31.png)",
-   "sic: 'षट्वञ्च' as printed; compare d007: page reads 'षट्वञ्च' (pass A 'षट्श्च', pass B 'षड्वञ्च'; decision other: षट्वञ्च); p.31: ष + conjunct whose head is ट (stem with leftward foot, as certain ट in षट्पञ्च same page; no rightward bowl of certain ड in षड्विधे p.26) over a small व, then ञ्च identical to ञ्च of षट्पञ्च (not the single-diagonal श्च of शलाकाश्च p.29); printed 'षट्वञ्च' (sic); both passes wrong"
+   "sic: 'षट्वञ्च' as printed; compare d007: page reads 'षट्वञ्च' (pass A 'षट्श्च', pass B 'षड्वञ्च'; decision other: षट्वञ्च); p.31: ष + conjunct whose head is ट (stem with leftward foot, as certain ट in षट्पञ्च same page; no rightward bowl of certain ड in षड्विधे p.26) over a small व, then ञ्च identical to ञ्च of षट्पञ्च (not the single-diagonal श्च of शलाकाश्च p.29); printed 'षट्वञ्च' (sic); both passes wrong",
+   "[X] proofreader first: ट + stacked letter read as व; a stacked प not excluded (see compare/CROSSCHECK.md)"
   ],
   "footnotes": []
  },
