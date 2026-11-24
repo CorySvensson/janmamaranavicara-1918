@@ -2185,5 +2185,61 @@
    "half-verse quotation"
   ],
   "footnotes": []
+ },
+ {
+  "n": 158,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "इत्येवमन्तेन ग्रन्थेन ।",
+  "scan_page": [
+   38
+  ],
+  "printed_page": "19",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 159,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "यद्वा क्वापि परमेश्वराय-तने शरीरम् अतिवाह्य पूर्वे विधौ क्रमेण पर-मेश्वरीभवति, तदुक्तं श्रीसात्वतायाम्",
+  "scan_page": [
+   38
+  ],
+  "printed_page": "19",
+  "uncertain": [
+   "'पूर्वे': a dot after the e-sign may be an anusvāra (पूर्वें) (crop p38_purve)"
+  ],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 160,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "‘प्रासादद्वारदेशाच्च यत्र शङ्खध्वनिश्चरन् । प्रयाति सर्वतो दिक्षु तत्क्षेत्रं वैष्णवं मतम् ॥",
+  "scan_page": [
+   38
+  ],
+  "printed_page": "19",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 161,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "मुनिप्रणीताद्द्विगुणं तदेव परिकीर्तितम् । सिद्धावतारिताद्देवात्तंदेव त्रिगुणं स्मृतम् ॥",
+  "scan_page": [
+   38
+  ],
+  "printed_page": "19",
+  "uncertain": [],
+  "notes": [
+   "sic: printed देवात्तंदेव with anusvāra over त्त (expected देवात्तदेव) (crop p38_satvata)"
+  ],
+  "footnotes": []
  }
 ]
