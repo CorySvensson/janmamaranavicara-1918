@@ -1348,5 +1348,78 @@
   ],
   "notes": [],
   "footnotes": []
+ },
+ {
+  "n": 95,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "तन्मूले द्वे ललाटाक्षिगण्डनासाघनास्थिका । पर्शुकास्तलकैः सार्धमर्वुदे च द्विसप्ततिः ॥",
+  "scan_page": [
+   30
+  ],
+  "printed_page": "११",
+  "uncertain": [
+   "'मर्वुदे': the letter after the reph read as व (no inner diagonal); alternative ब (crop passA/crops/p30_top-30.png)"
+  ],
+  "notes": [
+   "page 11: running head 'श्रीमद्भट्टवामदेवाचार्यविरचितः ।', number '११'"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 96,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "द्वौ शङ्खकौ कपालानि चत्वार्येव शिरस्तथा । उरः पञ्चदशास्थीनि पुरुषस्यास्थिसंग्रहः ॥’",
+  "scan_page": [
+   30
+  ],
+  "printed_page": "११",
+  "uncertain": [
+   "'शङ्खकौ': ङ्ख conjunct followed by कौ (crop passA/crops/p30_top-30.png)"
+  ],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 97,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "इति ।",
+  "scan_page": [
+   30
+  ],
+  "printed_page": "११",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 98,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "एतेष्वेव कपालभरणतुरुण्डरुण्डरुच-कनलयष्टीलनलकभेदेन अभिधानानि शास्त्रा-न्तरेषु उक्तानि ।",
+  "scan_page": [
+   30
+  ],
+  "printed_page": "११",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 99,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "स्थानान्तराणि आह",
+  "scan_page": [
+   30
+  ],
+  "printed_page": "११",
+  "uncertain": [],
+  "notes": [
+   "introduces a quotation; no daṇḍa printed"
+  ],
+  "footnotes": []
  }
 ]
