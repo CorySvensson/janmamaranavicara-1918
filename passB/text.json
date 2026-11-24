@@ -1227,5 +1227,35 @@
   "uncertain": [],
   "notes": [],
   "footnotes": []
+ },
+ {
+  "n": 89,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "धमनीनां शते द्वे तु पञ्चपेशीशतानि च ।’",
+  "scan_page": [
+   30
+  ],
+  "printed_page": "11",
+  "uncertain": [],
+  "notes": [
+   "half-verse closing the quotation with single daṇḍa"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 90,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "इति ।",
+  "scan_page": [
+   30
+  ],
+  "printed_page": "11",
+  "uncertain": [],
+  "notes": [
+   "stands alone at foot of page; rest of page blank"
+  ],
+  "footnotes": []
  }
 ]
