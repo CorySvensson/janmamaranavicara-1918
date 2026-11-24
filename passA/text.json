@@ -3303,5 +3303,48 @@
    "'बाह्यं बाह्यान्तरं' printed with ब (no inner diagonal visible at 300 dpi; read as ब by shape of the bowl)"
   ],
   "footnotes": []
+ },
+ {
+  "n": 230,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "इति ।",
+  "scan_page": [
+   41
+  ],
+  "printed_page": "२२",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 231,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "अनयोश्च पक्षयोरेकतरपक्षावलम्बने प्रवरगुरव एव प्रमाणम् ।",
+  "scan_page": [
+   41
+  ],
+  "printed_page": "२२",
+  "uncertain": [],
+  "notes": [
+   "daṇḍa printed closed up; normalised to one space"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 232,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "पित्रुद्देशेन च यागज-पहोमोपवासादि गुरुमाराध्य अवश्यं विधात-व्यम् इत्युक्तम् श्रीमहाकुले",
+  "scan_page": [
+   41
+  ],
+  "printed_page": "२२",
+  "uncertain": [],
+  "notes": [
+   "introduces a quotation; no daṇḍa printed; page ends here"
+  ],
+  "footnotes": []
  }
 ]
