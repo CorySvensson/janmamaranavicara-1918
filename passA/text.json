@@ -621,5 +621,74 @@
    "quoted prose definition, set indented in two lines"
   ],
   "footnotes": []
+ },
+ {
+  "n": 45,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "सा च जलादिमूलान्तं व्याप्य व्यवस्थिता ।",
+  "scan_page": [
+   25
+  ],
+  "printed_page": "६",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 46,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "‘वेद्यविलये संविदाधिक्यात् विद्या नाम कला ।’",
+  "scan_page": [
+   25
+  ],
+  "printed_page": "६",
+  "uncertain": [],
+  "notes": [
+   "quoted prose definition, set indented in two lines"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 47,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "सा च पुमादिमायान्तम् अध्वानम् अध्यास्ते ।",
+  "scan_page": [
+   25
+  ],
+  "printed_page": "६",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 48,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "‘कञ्चुकतरङ्गोपशमात् शान्ता नाम कला उच्यते ।’",
+  "scan_page": [
+   25
+  ],
+  "printed_page": "६",
+  "uncertain": [],
+  "notes": [
+   "quoted prose definition, set indented in two lines"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 49,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "सा च शुद्धविद्यादिशक्त्यन्ते स्थिता इति ।",
+  "scan_page": [
+   25
+  ],
+  "printed_page": "६",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
  }
 ]
