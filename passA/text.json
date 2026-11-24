@@ -2252,5 +2252,63 @@
    "set in smaller type"
   ],
   "footnotes": []
+ },
+ {
+  "n": 157,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "इति ।",
+  "scan_page": [
+   36
+  ],
+  "printed_page": "१७",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 158,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "अयमत्र संक्षेपार्थः–संभवभोगः जन्म-भोगः स्थितिभोगश्च इति तिस्रः शरीरस्य प्रागवस्था भवन्ति हि, तथाहि–जठरे चेत-नायां संजातायां गर्भभोगः, प्रसवसमये जन्म-भोगः, प्रसूतस्य बाल्यादिवयःपरावृत्त्या विचित्रः स्थितिभोगः ।",
+  "scan_page": [
+   36
+  ],
+  "printed_page": "१७",
+  "uncertain": [],
+  "notes": [
+   "daṇḍa after 'स्थितिभोगः' printed closed up; normalised to one space"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 159,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "मृतिभोगः यियासुता च द्वे चर-मावस्थे, तत्र मृतिभोगः विचित्रा शरीरपीडा, यियासुता आतिवाहिकशरीरसंबद्धा, तामेव च यियासुतामुद्दिश्य,",
+  "scan_page": [
+   36
+  ],
+  "printed_page": "१७",
+  "uncertain": [],
+  "notes": [
+   "ends with a comma and introduces a quotation; no daṇḍa printed"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 160,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "‘यं यं वापि स्मरन्भावम् .......... ।’",
+  "scan_page": [
+   36
+  ],
+  "printed_page": "१७",
+  "uncertain": [],
+  "notes": [
+   "abbreviated re-quotation: the rest of the line is printed as a row of dots (about ten), followed by a single daṇḍa and ’"
+  ],
+  "footnotes": []
  }
 ]
