@@ -913,5 +913,79 @@
    "'पञ्चाशतिः' as printed (crop passA/crops/p27_verses-27.png)"
   ],
   "footnotes": []
+ },
+ {
+  "n": 65,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "आर्तवं शोणितम् आग्नेयम्–अग्नीषोमीयत्वात् गर्भस्य ।",
+  "scan_page": [
+   27
+  ],
+  "printed_page": "८",
+  "uncertain": [],
+  "notes": [
+   "prose line inside the quotation, set at full width between verses"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 66,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "रसाद्रक्तं ततो मांसं मांसान्मेदश्च जायते । मेदसोऽस्थि ततो मज्जा मज्जातः शुक्रसंभवः ॥",
+  "scan_page": [
+   27
+  ],
+  "printed_page": "८",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 67,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "एवं मांसेन शुक्रत्वं रसो याति यथाक्रमम् । स्त्रीणां तथैव मासेन भवेदार्तवसंभवः ॥’",
+  "scan_page": [
+   27
+  ],
+  "printed_page": "८",
+  "uncertain": [],
+  "notes": [
+   "sic: printed 'मांसेन' with anusvāra (expected 'मासेन', as in the next pāda) (crop passA/crops/p27_verses2-27.png)"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 68,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "इति ।",
+  "scan_page": [
+   27
+  ],
+  "printed_page": "८",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 69,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "तदेवंभूते मातृपितृसंबन्धसंभूते अ-ग्नीषोमात्मके रक्तरेतसी कुसुमसमयादनन्तरं जननीजठरे रेतः कलिलीभवति, ततो बुद्बुदम्, ततः पेशी, ततो घनः यावदङ्गपरिग्रहः, अङ्ग-व्यक्तिः संविदुल्लासः सर्वाङ्गसंपत्तिरोजःसंचारः सुखदुःखसंवित्तिरिति यावत् प्रजायते ।",
+  "scan_page": [
+   27,
+   28
+  ],
+  "printed_page": "८-९",
+  "uncertain": [
+   "'अ-ग्नीषोमात्मके': the first akṣara of the second line is the ग्नी ligature (crop passA/crops/p27_agni-27.png)"
+  ],
+  "notes": [
+   "page 9: running head 'श्रीमद्भट्टवामदेवाचार्यविरचितः ।', number '९'"
+  ],
+  "footnotes": []
  }
 ]
