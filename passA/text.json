@@ -547,5 +547,79 @@
   "uncertain": [],
   "notes": [],
   "footnotes": []
+ },
+ {
+  "n": 40,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "एतेषां च तत्त्वानां वर्गशो यदनुगामि रूपम् एकरूपम्–एकरूपकलनासहिष्णुत्वात् सा कला कथ्यते ।",
+  "scan_page": [
+   24,
+   25
+  ],
+  "printed_page": "५-६",
+  "uncertain": [],
+  "notes": [
+   "page 6: running head 'जन्ममरणविचारः ।', number '६'; wide spacing before 'सा' in justified line"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 41,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "तथा हि",
+  "scan_page": [
+   25
+  ],
+  "printed_page": "६",
+  "uncertain": [],
+  "notes": [
+   "introduces a quotation; no daṇḍa printed"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 42,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "‘निवर्तन्ते यतस्तत्त्ववर्गाः सा निवृत्तिर्नाम कला ।’",
+  "scan_page": [
+   25
+  ],
+  "printed_page": "६",
+  "uncertain": [],
+  "notes": [
+   "quoted prose definition, set indented in two lines like verse"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 43,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "सा च पृथिव्यामेव व्यवस्थिता ।",
+  "scan_page": [
+   25
+  ],
+  "printed_page": "६",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 44,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "‘कारणत्वे पूरणाप्यायकारित्वात् प्रतिष्ठा नाम कला उच्यते ।’",
+  "scan_page": [
+   25
+  ],
+  "printed_page": "६",
+  "uncertain": [],
+  "notes": [
+   "quoted prose definition, set indented in two lines"
+  ],
+  "footnotes": []
  }
 ]
