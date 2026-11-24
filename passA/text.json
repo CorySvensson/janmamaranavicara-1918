@@ -1904,5 +1904,62 @@
   "uncertain": [],
   "notes": [],
   "footnotes": []
+ },
+ {
+  "n": 134,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "पुरुषोऽनृतवादी च पिशुनः पुरुषस्तथा । अनिबद्धप्रलापी च मृगपक्षिषु जायते ॥",
+  "scan_page": [
+   33
+  ],
+  "printed_page": "१४",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 135,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "अदत्तादाननिरतः परदारोपसेवकः । हिंसकश्चाविधानेन स्थावरेषूपजायते ॥’",
+  "scan_page": [
+   33
+  ],
+  "printed_page": "१४",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 136,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "इत्यादि, अयं तु उक्तयातनस्य नियोगः, अद्वयरूपस्य आत्मनः कुतस्त्योऽयं भेदः? इति चेत्–मायामहामोहविकल्पकल्पित इत्याह",
+  "scan_page": [
+   33
+  ],
+  "printed_page": "१४",
+  "uncertain": [],
+  "notes": [
+   "question mark '?' printed after 'भेदः'",
+   "introduces a quotation; no daṇḍa printed"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 137,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "‘आकाशमेकं हि यथा घटादिषु पृथग्भवेत् । तथात्मैकोऽप्यनेकश्च जलाधारेष्विवांशुमान् ॥’",
+  "scan_page": [
+   33
+  ],
+  "printed_page": "१४",
+  "uncertain": [],
+  "notes": [
+   "page ends with this verse"
+  ],
+  "footnotes": []
  }
 ]
