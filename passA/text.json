@@ -1201,5 +1201,76 @@
    "quoted prose set indented; no daṇḍa printed"
   ],
   "footnotes": []
+ },
+ {
+  "n": 85,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "इत्याद्युपक्रम्य उक्तः ।",
+  "scan_page": [
+   29
+  ],
+  "printed_page": "१०",
+  "uncertain": [],
+  "notes": [
+   "daṇḍa printed closed up to 'उक्तः' with no space; normalised to one space per convention"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 86,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "अत्रैव इदं पुंस्त्रीनपुंसक-लक्षणं प्रकृतित्रयकारणम्",
+  "scan_page": [
+   29
+  ],
+  "printed_page": "१०",
+  "uncertain": [],
+  "notes": [
+   "introduces a quotation; no daṇḍa printed"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 87,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "‘सोमाधिक्येन पुंजन्म सूर्याधिक्येन योषितः । साम्यात्क्लीबस्तु वातेन भेदात्स्याद्बह्वपत्यता ॥’",
+  "scan_page": [
+   29
+  ],
+  "printed_page": "१०",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 88,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "इति ।",
+  "scan_page": [
+   29
+  ],
+  "printed_page": "१०",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 89,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "अवयवभेदोऽपि",
+  "scan_page": [
+   29
+  ],
+  "printed_page": "१०",
+  "uncertain": [],
+  "notes": [
+   "introduces a quotation; no daṇḍa printed"
+  ],
+  "footnotes": []
  }
 ]
