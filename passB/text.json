@@ -2977,5 +2977,81 @@
    "four-line layout, even lines indented; line-break hyphen after 'निधाना'"
   ],
   "footnotes": []
+ },
+ {
+  "n": 214,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "इति ।",
+  "scan_page": [
+   43
+  ],
+  "printed_page": "24",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 215,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "श्रीमद्योगेश्वराचार्यप्रसादासादितस्थितिः । वामदेवश्चकारेदं जन्ममृत्युविचारणम् ॥",
+  "scan_page": [
+   43
+  ],
+  "printed_page": "24",
+  "uncertain": [],
+  "notes": [
+   "author's closing verse, no quotation marks"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 216,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "अभिनवमदमन्थरा पुरन्ध्री मधुसमये मधुराश्च गीतिबन्धाः । वत वत हृदयं हरन्ति वाचो ललितपदाश्च रहस्यवस्तुगर्भाः ॥",
+  "scan_page": [
+   43
+  ],
+  "printed_page": "24",
+  "uncertain": [],
+  "notes": [
+   "four-line layout, even lines indented",
+   "sic: printed वत वत with व (expected बत बत) (crop p43_bata)"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 217,
+  "printed_number": null,
+  "kind": "colophon",
+  "deva": "समाप्तोऽयं जन्ममरणविचाराख्यो ग्रन्थः ॥",
+  "scan_page": [
+   43
+  ],
+  "printed_page": "24",
+  "uncertain": [
+   "'समाप्तो': the second akṣara is the प्त ligature (compare 'सप्त' on scan p.42); anusvāra on ऽयं faint (crop p43_samapta)"
+  ],
+  "notes": [
+   "short rule follows"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 218,
+  "printed_number": null,
+  "kind": "colophon",
+  "deva": "कृतिस्तत्रभवन्महामाहेश्वराचार्यवर्यश्रीमद्भट्टवामदेवस्य ॥",
+  "scan_page": [
+   44
+  ],
+  "printed_page": "25",
+  "uncertain": [],
+  "notes": [
+   "crop p44_colophon; ornamental rule follows, then the editor's series verses (not transcribed)"
+  ],
+  "footnotes": []
  }
 ]
