@@ -2308,5 +2308,76 @@
    "'क्रमात्।' printed without space before daṇḍa; normalised"
   ],
   "footnotes": []
+ },
+ {
+  "n": 167,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "तत्र स्वयंभुवो द्वेधा केऽप्यनुग्रहतत्पराः । केऽपि स्वकार्येणायाताः पूर्वे निर्वाणदायिनः ॥’",
+  "scan_page": [
+   39
+  ],
+  "printed_page": "20",
+  "uncertain": [],
+  "notes": [
+   "'पूर्वे': e-sign + reph glyph with dot-like tail, read as plain े"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 168,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "इति । तत्रापि न सर्वस्य मोक्ष इत्युक्तम्,",
+  "scan_page": [
+   39
+  ],
+  "printed_page": "20",
+  "uncertain": [],
+  "notes": [
+   "ends with comma, leads into the quotation"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 169,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "‘पशुमात्रस्य सालोक्यं सामीप्यं दीक्षितस्य तु । तत्परस्य तु सायुज्यमित्याज्ञा पारमेश्वरी ॥",
+  "scan_page": [
+   39
+  ],
+  "printed_page": "20",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 170,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "यस्तूर्ध्वशास्त्रगस्तत्र त्यक्तास्थः संशयेन सः । व्रजेदायतनं नैव स फलं किंचिदश्नुते ॥",
+  "scan_page": [
+   39
+  ],
+  "printed_page": "20",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 171,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "दीक्षायतनविज्ञानद्वेषिणो ये तु चेतसा । आचरन्ति च तत्ते वै सर्वे निरयगामिनः ॥",
+  "scan_page": [
+   39
+  ],
+  "printed_page": "20",
+  "uncertain": [],
+  "notes": [
+   "'सर्वे': e-sign + reph glyph with dot-like tail (crop p39_sarve)"
+  ],
+  "footnotes": []
  }
 ]
