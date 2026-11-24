@@ -1736,5 +1736,75 @@
   "uncertain": [],
   "notes": [],
   "footnotes": []
+ },
+ {
+  "n": 122,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "मुनिः पाराशर्योऽपि आह",
+  "scan_page": [
+   32
+  ],
+  "printed_page": "१३",
+  "uncertain": [],
+  "notes": [
+   "page 13: running head 'श्रीमद्भट्टवामदेवाचार्यविरचितः ।', number '१३'",
+   "introduces a quotation; no daṇḍa printed"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 123,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "‘सर्वाशुचिनिधानस्य कृतघ्नस्य विनाशिनः । शरीरकस्यापि कृते मूढाः पापानि कुर्वते ॥",
+  "scan_page": [
+   32
+  ],
+  "printed_page": "१३",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 124,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "आहारैर्नीयमानाय क्रमाद्दुःखेन रम्यताम् । को हि नाम शरीराय धर्मापेतं समाचरेत् ॥’",
+  "scan_page": [
+   32
+  ],
+  "printed_page": "१३",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 125,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "इति ।",
+  "scan_page": [
+   32
+  ],
+  "printed_page": "१३",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 126,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "एवं शरीरमुक्त्वा शरीरिस्वरूपमुच्यते",
+  "scan_page": [
+   32
+  ],
+  "printed_page": "१३",
+  "uncertain": [],
+  "notes": [
+   "introduces a quotation; no daṇḍa printed"
+  ],
+  "footnotes": []
  }
 ]
