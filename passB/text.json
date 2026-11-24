@@ -1158,5 +1158,74 @@
   ],
   "notes": [],
   "footnotes": []
+ },
+ {
+  "n": 84,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "आमाशयोऽथ हृदयं स्थूलान्त्रं गुदमेव च । उत्तरौ च गुदौ कोष्ठौ विस्तारोऽयमुदाहृतः ॥",
+  "scan_page": [
+   30
+  ],
+  "printed_page": "11",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 85,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "कनीनिके साक्षिकूटे शष्कुली कर्णपुत्रिके । गण्डौ शङ्खौ भ्रुवौ कष्टवेष्टावोष्ठौ कुकुन्दरे ॥",
+  "scan_page": [
+   30
+  ],
+  "printed_page": "11",
+  "uncertain": [
+   "'कष्टवेष्टा': first conjunct read as ष्ट (crop p30_kantha)"
+  ],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 86,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "वङ्क्षणौ वृषणौ वृक्कौ श्लेष्मसंघातिकौ स्तनौ । उपजिह्वास्फिजौ जिह्वाजंघे चोरू च पिण्डिके ॥",
+  "scan_page": [
+   30
+  ],
+  "printed_page": "11",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 87,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "तालूदरवस्तिशीर्षे चिबुके गलशुण्डिके । अक्षिपक्ष्मचतुष्कं च पद्धस्तहृदयानि तु ॥",
+  "scan_page": [
+   30
+  ],
+  "printed_page": "11",
+  "uncertain": [
+   "'तालूदर': vowel under ल read as ू (crop p30_talu)"
+  ],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 88,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "अवटुश्चैवमादीनि स्थानान्यत्र शरीरके । नवच्छिद्राणि तान्येव प्राणस्यायतनानि च ॥",
+  "scan_page": [
+   30
+  ],
+  "printed_page": "11",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
  }
 ]
