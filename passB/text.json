@@ -1091,5 +1091,72 @@
   "uncertain": [],
   "notes": [],
   "footnotes": []
+ },
+ {
+  "n": 79,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "तन्मूले द्वे ललाटाक्षिगण्डनासाघनास्थिका । पर्शुकास्तलकैः सार्धमर्बुदे च द्विसप्ततिः ॥",
+  "scan_page": [
+   30
+  ],
+  "printed_page": "11",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 80,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "द्वौ शङ्खौ कपालानि चत्वार्येव शिरस्तथा । उरः पञ्चदशास्थीनि पुरुषस्यास्थिसंग्रहः ॥’",
+  "scan_page": [
+   30
+  ],
+  "printed_page": "11",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 81,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "इति । एतेष्वेव कपालभरणतुरुण्डरुण्डरुच-कनलयष्टीलनलकभेदेन अभिधानानि शास्त्रा-न्तरेषु उक्तानि ।",
+  "scan_page": [
+   30
+  ],
+  "printed_page": "11",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 82,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "स्थानान्तराणि आह",
+  "scan_page": [
+   30
+  ],
+  "printed_page": "11",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 83,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "‘वसावपावहननं नाभिक्लोमयकृत्प्लिहा । क्षुद्रान्त्रवृक्कशको वस्तिः पुरीषापान एव च ॥",
+  "scan_page": [
+   30
+  ],
+  "printed_page": "11",
+  "uncertain": [
+   "'वृक्कशको': the ligature after वृ read as क्क; a hook below could be read as कू (crop p30_ksudra)"
+  ],
+  "notes": [],
+  "footnotes": []
  }
 ]
