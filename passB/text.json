@@ -317,5 +317,74 @@
    "lead-in standing alone at the top of the page"
   ],
   "footnotes": []
+ },
+ {
+  "n": 24,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "‘सअल उत्त पुरिपुण्ण उ सअल्लउत्त उत्तिण्ण । परि आणह अत्ताण उ परि मसिवेण समाण उ ॥’",
+  "scan_page": [
+   24
+  ],
+  "printed_page": "5",
+  "uncertain": [],
+  "notes": [
+   "vernacular (Apabhraṃśa) verse in four lines; crop p24_apabhramsha"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 25,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "इति । एतेषां च उक्तरूपाणां तत्त्वानां प्रमा-तृभेदे वैचित्र्यात् प्रमेयवैचित्र्यं भवति इति श्रीपूर्वशास्त्रे कथितम्, तथाहि",
+  "scan_page": [
+   24
+  ],
+  "printed_page": "5",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 26,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "‘शक्तिमच्छक्तिभेदेन धरातत्त्वं विभिद्यते । स्वरूपसहितं तच्च विज्ञेयं दशपञ्चधा ॥",
+  "scan_page": [
+   24
+  ],
+  "printed_page": "5",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 27,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "अनेनैव विधानेन पुंस्तत्त्वात्तु कलान्तिकम् । त्रयोदशविधं ज्ञेयं रुद्रवत्प्रलयाकलः ॥",
+  "scan_page": [
+   24
+  ],
+  "printed_page": "5",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 28,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "तद्वन्मायापि विज्ञेया नवधा ज्ञानकेवलः । मन्त्राः सप्तविधास्तद्वत्पञ्चधा मन्त्रनायकाः ॥",
+  "scan_page": [
+   24
+  ],
+  "printed_page": "5",
+  "uncertain": [],
+  "notes": [
+   "'सप्त' ligature distinguished from स by comparison (crop p24_saptavidha)"
+  ],
+  "footnotes": []
  }
 ]
