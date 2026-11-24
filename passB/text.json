@@ -1257,5 +1257,74 @@
    "stands alone at foot of page; rest of page blank"
   ],
   "footnotes": []
+ },
+ {
+  "n": 91,
+  "printed_number": null,
+  "kind": "other",
+  "deva": "‘स्त्रीणां च स्तनयोर्गर्तादष्टात्रिंशदधिकाः सपेश्यो धमन्यो भवन्ति’",
+  "scan_page": [
+   31
+  ],
+  "printed_page": "12",
+  "uncertain": [],
+  "notes": [
+   "quoted prose set as an indented block of two lines"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 92,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "इति सौश्रुतः ।",
+  "scan_page": [
+   31
+  ],
+  "printed_page": "12",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 93,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "‘एकान्नत्रिंशल्लक्षाणि नव स्नायुशतानि च । षट्पञ्चशानि तु ज्ञेया सिरा धमनिसन्ततिः ॥",
+  "scan_page": [
+   31
+  ],
+  "printed_page": "12",
+  "uncertain": [],
+  "notes": [
+   "'षट्पञ्चशानि' as printed (crop p31_satpanca)"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 94,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "सप्तोत्तरं मर्मशतं द्वे तु संधिशते तथा । लोम्नां कोट्यस्तु पञ्चाशच्चतस्रः कोट्य एव च ॥",
+  "scan_page": [
+   31
+  ],
+  "printed_page": "12",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 95,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "रसस्य नव विज्ञेया जलस्याञ्जलयो दश । सप्त वै तु पुरीषस्य रक्तस्याष्टौ प्रकीर्तिताः ॥",
+  "scan_page": [
+   31
+  ],
+  "printed_page": "12",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
  }
 ]
