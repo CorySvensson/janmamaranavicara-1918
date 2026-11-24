@@ -2097,5 +2097,81 @@
    "printed with anusvāra before the daṇḍa"
   ],
   "footnotes": []
+ },
+ {
+  "n": 147,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "ततश्च तस्मिन् शरीरयन्त्रे विघटिते सा संवित् प्राणनात्मताम् अवलम्ब्य आति-वाहिकेन देहेन देहान्तरं नीयते, ततश्च आ-तिवाहिकं शरीरकं भूतभविष्यद्देहान्तराले यु-ग्यस्थानीयं संभवति यदारूढोऽसौ पुद्गलः शरीरान्तरासङ्गम् अनुभवति, उक्तं च कोश-भाष्ये",
+  "scan_page": [
+   34,
+   35
+  ],
+  "printed_page": "१५-१६",
+  "uncertain": [],
+  "notes": [
+   "page 16: running head 'जन्ममरणविचारः ।', number '१६'",
+   "introduces a quotation; no daṇḍa printed"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 148,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "‘मृत्यूपपत्तिभवयोरन्तरा भवतीह यः । गम्यदेशानुषक्तत्वादुपपन्नोऽन्तराभवः ॥",
+  "scan_page": [
+   35
+  ],
+  "printed_page": "१६",
+  "uncertain": [],
+  "notes": [
+   "quoted verses set in smaller type (crop passA/crops/p35_kosa-35.png)"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 149,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "व्रीहिसंतानसाधर्म्यादवच्छिन्नसमुद्भवः । प्रतिविम्बमसिद्धित्वादसाम्याच्च निदर्शनात् ॥",
+  "scan_page": [
+   35
+  ],
+  "printed_page": "१६",
+  "uncertain": [
+   "'प्रतिविम्ब': printed with व (no inner diagonal); alternative ब"
+  ],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 150,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "स पुनर्मरणात्पूर्वमुपपत्तिक्षणात्परम् । स्वजातिशुद्धकर्माक्षदृश्यकर्मविवेकवान् ॥’",
+  "scan_page": [
+   35
+  ],
+  "printed_page": "१६",
+  "uncertain": [
+   "'पुनर्मरणात्': the reph over म is faint in the 400 dpi crop but visible in the 300 dpi page render (crop passA/crops/p35_sruti-35.png)",
+   "'दृश्य': conjunct read as दृ + श्य"
+  ],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 151,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "इति ।",
+  "scan_page": [
+   35
+  ],
+  "printed_page": "१६",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
  }
 ]
