@@ -3002,5 +3002,83 @@
   "uncertain": [],
   "notes": [],
   "footnotes": []
+ },
+ {
+  "n": 210,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "भगवता भोगिपतिनापि",
+  "scan_page": [
+   40
+  ],
+  "printed_page": "२१",
+  "uncertain": [
+   "'भोगिपतिना': the first akṣara is printed with what looks like the e-sign only (भेगि); read as भो with the ā-stroke merged or lost (crop passA/crops/p40_tirthe-40.png)"
+  ],
+  "notes": [
+   "introduces a quotation; no daṇḍa printed"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 211,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "‘तीर्थे श्वपचगृहे वा नष्टस्मृतिरपि परित्यजन्देहम् । ज्ञानसमकालमुक्तः कैवल्यं याति हतशोकः ॥’",
+  "scan_page": [
+   40
+  ],
+  "printed_page": "२१",
+  "uncertain": [],
+  "notes": [
+   "āryā verse printed in four staggered lines (lines 7-10 of the page)"
+  ],
+  "footnotes": [
+   {
+    "marker": "पं० ९",
+    "text": "पं० ९ क० पु० ज्ञानसत्त्वकालेति पाठः ।"
+   }
+  ]
+ },
+ {
+  "n": 212,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "इति ।",
+  "scan_page": [
+   40
+  ],
+  "printed_page": "२१",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 213,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "श्रीमत्पौष्करायामपि उक्तम्",
+  "scan_page": [
+   40
+  ],
+  "printed_page": "२१",
+  "uncertain": [],
+  "notes": [
+   "introduces a quotation; no daṇḍa printed"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 214,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "‘क्षित्यन्तानां च तत्त्वानां देवत्वेन व्यवस्थितः । मन्त्रज्ञो भगवद्भक्तः श्रद्दधानः सदास्तिकः ॥",
+  "scan_page": [
+   40
+  ],
+  "printed_page": "२१",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
  }
 ]
