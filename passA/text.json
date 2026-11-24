@@ -2507,5 +2507,77 @@
   "uncertain": [],
   "notes": [],
   "footnotes": []
+ },
+ {
+  "n": 175,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "एतदेवमुक्तरूपेण असौ आतिवा-हिकेन देहेन देहान्तरं नीयते, सोऽपि देहः सुप्तोत्थितात् प्रबोधम् अवाप्य प्राणिति, उक्तेन चक्रेण सोऽपि विनश्यति, यावत् अर-घट्टघटीयन्त्रवत् परिवर्तमानोऽणुः नानाकायनि-कायैः संसरति संसारे ।",
+  "scan_page": [
+   37,
+   38
+  ],
+  "printed_page": "१८-१९",
+  "uncertain": [],
+  "notes": [
+   "page 19: running head 'श्रीमद्भट्टवामदेवाचार्यविरचितः ।', number '१९'"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 176,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "तथा च श्रुतिः",
+  "scan_page": [
+   38
+  ],
+  "printed_page": "१९",
+  "uncertain": [],
+  "notes": [
+   "introduces a quotation; no daṇḍa printed"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 177,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "‘सस्यमिव मर्त्यः पच्यते सस्यमिव जायते पुनः ।’",
+  "scan_page": [
+   38
+  ],
+  "printed_page": "१९",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 178,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "इति ।",
+  "scan_page": [
+   38
+  ],
+  "printed_page": "१९",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 179,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "‘वासांसि जीर्णानि यथा विहाय ।’",
+  "scan_page": [
+   38
+  ],
+  "printed_page": "१९",
+  "uncertain": [],
+  "notes": [
+   "single pāda quoted"
+  ],
+  "footnotes": []
  }
 ]
