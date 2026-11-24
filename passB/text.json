@@ -2587,5 +2587,78 @@
     "text": "क० पु० मूलादर्शपुस्तके ‘कन्यकायतनं’ इत्येवंविधः पाठोऽ-संगतार्थः संदृश्यते ।"
    }
   ]
+ },
+ {
+  "n": 186,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "इति । तथा",
+  "scan_page": [
+   41
+  ],
+  "printed_page": "22",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 187,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "‘स्वस्थचेष्टाश्च ये मर्त्याः स्मरन्ति मम नारद । काष्ठपाषाणतुल्यांस्तानन्तकाले स्माराम्यहम् ॥’",
+  "scan_page": [
+   41
+  ],
+  "printed_page": "22",
+  "uncertain": [],
+  "notes": [
+   "sic: printed स्माराम्यहम् (expected स्मराम्यहम्)"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 188,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "इत्युक्तं । न च संस्थितस्य उत्तमतया अधि-कारिणो लोकयात्राप्रसिद्धास्रुविमोचनादिपरि-देवितं कार्यम्, यथोक्तं श्रीपूर्वशासने",
+  "scan_page": [
+   41
+  ],
+  "printed_page": "22",
+  "uncertain": [
+   "'प्रसिद्धास्रु': conjunct read as स्रु; could be स्त्रु (crop p41_prasiddha)"
+  ],
+  "notes": [
+   "'इत्युक्तं ।' anusvāra before daṇḍa as printed"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 189,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "‘निषिद्धं सर्वशास्त्राणां रोदनं कायशासनम् । विशेषाद्भैरवे तन्त्रे शम्बरं पशुकल्पितम् ॥",
+  "scan_page": [
+   41
+  ],
+  "printed_page": "22",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 190,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "अयुक्तमिममाचारं त्यजेद्वै नौर्ध्वदैहिकम् ।’",
+  "scan_page": [
+   41
+  ],
+  "printed_page": "22",
+  "uncertain": [],
+  "notes": [
+   "half-verse closing the quotation"
+  ],
+  "footnotes": []
  }
 ]
