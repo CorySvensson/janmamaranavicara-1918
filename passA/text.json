@@ -1,0 +1,75 @@
+[
+ {
+  "n": 1,
+  "printed_number": null,
+  "kind": "heading",
+  "deva": "ॐ नमः शिवायामृतवपुषे ।",
+  "scan_page": [
+   20
+  ],
+  "printed_page": null,
+  "uncertain": [],
+  "notes": [
+   "small type, top of first text page; page number not printed on this page (first page of text = printed p. 1 by sequence)"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 2,
+  "printed_number": null,
+  "kind": "heading",
+  "deva": "अथ जन्ममरणविचारग्रन्थः ।",
+  "scan_page": [
+   20
+  ],
+  "printed_page": null,
+  "uncertain": [],
+  "notes": [
+   "'अथ' printed on its own line above the title in larger type; title followed by an ornamental rule"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 3,
+  "printed_number": null,
+  "kind": "heading",
+  "deva": "श्रीमद्भट्टवामदेवाचार्यविरचितः ।",
+  "scan_page": [
+   20
+  ],
+  "printed_page": null,
+  "uncertain": [],
+  "notes": [
+   "followed by an ornamental rule"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 4,
+  "printed_number": "१",
+  "kind": "verse",
+  "deva": "सान्द्रोद्रेकक्षुभितमभितः स्वान्तमन्तर्नियम्य प्रायो धत्ते नवनवरसोल्लेखमानन्दकन्दम् । भूयो भूयः प्रलयविभवोद्दामदुःखान्तरायो योऽसावन्तर्जयति हृदये कोऽपि संविद्विकासः १",
+  "scan_page": [
+   20
+  ],
+  "printed_page": null,
+  "uncertain": [],
+  "notes": [
+   "verse number printed bare '१' without double daṇḍa; followed by a short rule"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 5,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "इह खलु निखिलजगदात्मा सर्वोत्तीर्णश्च सर्वमयश्च विकल्पासंकुचितसंवित्प्रकाशरूपः, अनवच्छिन्नचिदानन्दविश्रान्तः प्रसरदविरल-विचित्रपञ्चवाहवाहवाहिनीमहोदधिः, निरति-शयस्वातन्त्र्यसीमनि प्रगल्भमानः सर्वशक्तिख-चित एक एव अस्ति संविदात्मा महेश्वरः ।",
+  "scan_page": [
+   20
+  ],
+  "printed_page": null,
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ }
+]
