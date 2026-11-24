@@ -3346,5 +3346,82 @@
    "introduces a quotation; no daṇḍa printed; page ends here"
   ],
   "footnotes": []
+ },
+ {
+  "n": 233,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "‘आसूत्रिते भागलुप्ते यथेष्टरजसान्विते । अपि मन्त्रमनाहूय मण्डले विधिचोदिते ॥",
+  "scan_page": [
+   42
+  ],
+  "printed_page": "२३",
+  "uncertain": [
+   "'भागलुप्ते': the akṣara after 'लु' read as the प्त ligature (resembles स; alternative 'भागलुसे') (crop passA/crops/p42_asutrite-42.png)"
+  ],
+  "notes": [
+   "page 23: running head 'श्रीमद्भट्टवामदेवाचार्यविरचितः ।', number '२३'"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 234,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "संनिधानं प्रकुर्वन्ति मन्त्राणां सप्तकोटयः । किं पुनः कौलिकाम्नायस्तत्राहूय प्रपूजितः ॥",
+  "scan_page": [
+   42
+  ],
+  "printed_page": "२३",
+  "uncertain": [
+   "'सप्तकोटयः': प्त ligature (resembles स)"
+  ],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 235,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "समुद्दिश्य पितॄन्भद्रे तदानन्त्याय कल्पते ॥’",
+  "scan_page": [
+   42
+  ],
+  "printed_page": "२३",
+  "uncertain": [
+   "'पितॄन्': the vowel sign under त read as ॄ (long); could be ृ"
+  ],
+  "notes": [
+   "half-verse closing the quotation with ॥’"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 236,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "इति ।",
+  "scan_page": [
+   42
+  ],
+  "printed_page": "२३",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 237,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "श्रीप्रचण्डभैरवेऽपि उक्तम्",
+  "scan_page": [
+   42
+  ],
+  "printed_page": "२३",
+  "uncertain": [],
+  "notes": [
+   "introduces a quotation; no daṇḍa printed"
+  ],
+  "footnotes": []
  }
 ]
