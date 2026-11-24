@@ -690,5 +690,78 @@
   "uncertain": [],
   "notes": [],
   "footnotes": []
+ },
+ {
+  "n": 50,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "एतदेव अण्डचतुष्टयं पार्थिवप्राकृतमायीयशा-क्तलक्षणम् ।",
+  "scan_page": [
+   25
+  ],
+  "printed_page": "६",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 51,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "‘सर्वातीतत्वात् शिवतत्त्वे शान्त्यतीता ।’",
+  "scan_page": [
+   25
+  ],
+  "printed_page": "६",
+  "uncertain": [],
+  "notes": [
+   "quoted prose definition, set indented"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 52,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "इति ।",
+  "scan_page": [
+   25
+  ],
+  "printed_page": "६",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 53,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "परं तु तत्त्वं स्वतन्त्रत्वात् कलाती-तम्, आसामेव कलानां तत्त्ववदन्तर्भूतानि भुवनान्यपि बोद्धव्यानि, एवं स्थूलसूक्ष्मपर-त्वेन भुवनतत्त्वकलारूपं त्रिविधरूपं प्रमेयम् उक्तम्, प्रमाणमपि तथैव पद-मन्त्र-वर्णतया त्रिविधमेव–इति एकस्यैव पूर्णप्रमातुः स्वात-न्त्र्यात् संसरतः षड्विधे अध्वनि विश्रान्तिरुक्ता ।",
+  "scan_page": [
+   25,
+   26
+  ],
+  "printed_page": "६-७",
+  "uncertain": [],
+  "notes": [
+   "page 7: running head 'श्रीमद्भट्टवामदेवाचार्यविरचितः ।', number '७'",
+   "'पद-मन्त्र-वर्णतया': hyphens printed mid-line"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 54,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "भवन्ति चात्र दीक्षापरिघटनसंग्रहश्लोकाः",
+  "scan_page": [
+   26
+  ],
+  "printed_page": "७",
+  "uncertain": [],
+  "notes": [
+   "introduces verses; no daṇḍa printed"
+  ],
+  "footnotes": []
  }
 ]
