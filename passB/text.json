@@ -386,5 +386,73 @@
    "'सप्त' ligature distinguished from स by comparison (crop p24_saptavidha)"
   ],
   "footnotes": []
+ },
+ {
+  "n": 29,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "त्रिधा मन्त्रेश्वरेशानाः शिवः साक्षान्न भिद्यते । यः पुनः सर्वतत्त्वानि वेत्त्येतानि यथार्थतः ॥",
+  "scan_page": [
+   24
+  ],
+  "printed_page": "5",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 30,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "स गुरुर्मत्समः प्रोक्तो मन्त्रवीर्यप्रकाशकः । दृष्टाः संभाषितास्तेन स्पृष्टाश्च प्रीतचेतसा ॥",
+  "scan_page": [
+   24
+  ],
+  "printed_page": "5",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 31,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "नराः पापैः प्रमुच्यन्ते सप्तजन्मकृतैरपि ।’",
+  "scan_page": [
+   24
+  ],
+  "printed_page": "5",
+  "uncertain": [],
+  "notes": [
+   "half-verse closing the quotation, ends with single daṇḍa"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 32,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "इति । तदेवम् अनेकावसायोऽयं तत्त्वक्रमः ।",
+  "scan_page": [
+   24
+  ],
+  "printed_page": "5",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 33,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "एतेषां च तत्त्वानां वर्गशो यदनुगामि रूपम् एकरूपम्–एकरूपकलनासहिष्णुत्वात् सा कला कथ्यते । तथा हि",
+  "scan_page": [
+   24,
+   25
+  ],
+  "printed_page": "5-6",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
  }
 ]
