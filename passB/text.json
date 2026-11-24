@@ -1445,5 +1445,70 @@
   "uncertain": [],
   "notes": [],
   "footnotes": []
+ },
+ {
+  "n": 105,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "मुनिः पाराशर्योऽपि आह",
+  "scan_page": [
+   32
+  ],
+  "printed_page": "13",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 106,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "‘सर्वाशुचिनिधानस्य कृतघ्नस्य विनाशिनः । शरीरकस्यापि कृते मूढाः पापानि कुर्वते ॥",
+  "scan_page": [
+   32
+  ],
+  "printed_page": "13",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 107,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "आहारैर्नीयमानाय क्रमाद्दुःखेन रम्यताम् । को हि नाम शरीराय धर्मापेतं समाचरेत् ॥’",
+  "scan_page": [
+   32
+  ],
+  "printed_page": "13",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 108,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "इति । एवं शरीरमुक्त्वा शरीरिस्वरूपमुच्यते",
+  "scan_page": [
+   32
+  ],
+  "printed_page": "13",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 109,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "‘द्वासप्ततिसहस्राणि हृदयादभिनिःसृताः । हिता नामाहिता नाड्यस्तासां मध्ये शशिप्रभम् ॥",
+  "scan_page": [
+   32
+  ],
+  "printed_page": "13",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
  }
 ]
