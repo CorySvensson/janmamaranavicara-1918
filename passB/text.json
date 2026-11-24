@@ -1948,15 +1948,15 @@
   "n": 141,
   "printed_number": null,
   "kind": "prose",
-  "deva": "इति । अत्र च त्रिषयनैयत्येन विभागो व्यास-मुनिनैव कृतः ।",
+  "deva": "इति । अत्र च विषयनैयत्येन विभागो व्यास-मुनिनैव कृतः ।",
   "scan_page": [
    37
   ],
   "printed_page": "18",
-  "uncertain": [
-   "'त्रिषय': first akṣara looks like त्रि rather than वि; compare वि in 'विभागो' on the same line"
+  "uncertain": [],
+  "notes": [
+   "'विषय' confirmed at 400 dpi (crop p37_trisaya)"
   ],
-  "notes": [],
   "footnotes": []
  },
  {
@@ -2006,13 +2006,15 @@
   "n": 145,
   "printed_number": null,
   "kind": "prose",
-  "deva": "इत्यादिश्रुताबुक्ताः । अन्यत्रापि",
+  "deva": "इत्यादिश्रुतावुक्ताः । अन्यत्रापि",
   "scan_page": [
    37
   ],
   "printed_page": "18",
   "uncertain": [],
-  "notes": [],
+  "notes": [
+   "'वु' read as व (crop p37_srutau)"
+  ],
   "footnotes": []
  },
  {
