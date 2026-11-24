@@ -3649,5 +3649,85 @@
    "introduces a quotation; no daṇḍa printed"
   ],
   "footnotes": []
+ },
+ {
+  "n": 254,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "‘विदितमतिसतत्त्वाः संविदम्भोनिधाना-दचलहृदयवीर्याकर्षनिष्पीडनोत्थम् । अमृतमिति निगीर्णे कालकूटेऽपि देवा यदि पिवत तदानीं निश्चितं वः शिवत्वम् ॥’",
+  "scan_page": [
+   43
+  ],
+  "printed_page": "२४",
+  "uncertain": [
+   "'निधाना-दचल': the first akṣara of the second line may carry a virāma (द्चल); read as द (crop passA/crops/p43_vidita-43.png)",
+   "'पिवत' printed with व; alternative ब ('पिबत') (crop passA/crops/p43_dacala-43.png)"
+  ],
+  "notes": [
+   "mālinī verse in four staggered lines with a line-break hyphen after 'निधाना'"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 255,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "इति ।",
+  "scan_page": [
+   43
+  ],
+  "printed_page": "२४",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 256,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "श्रीमद्योगेश्वराचार्यप्रसादासादितस्थितिः । वामदेवश्चकारेदं जन्ममृत्युविचारणम् ॥",
+  "scan_page": [
+   43
+  ],
+  "printed_page": "२४",
+  "uncertain": [],
+  "notes": [
+   "author's concluding verse, no quotation marks"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 257,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "अभिनवमदमन्थरा पुरन्ध्री मधुसमये मधुराश्च गीतिबन्धाः । बत बत हृदयं हरन्ति वाचो ललितपदाश्च रहस्यवस्तुगर्भाः ॥",
+  "scan_page": [
+   43
+  ],
+  "printed_page": "२४",
+  "uncertain": [
+   "'बत बत': printed letter resembles व; read as ब (alternative 'वत वत')"
+  ],
+  "notes": [
+   "printed in four staggered lines, indented further than the preceding verse"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 258,
+  "printed_number": null,
+  "kind": "colophon",
+  "deva": "समाप्तोऽयं जन्ममरणविचाराख्यो ग्रन्थः ॥",
+  "scan_page": [
+   43
+  ],
+  "printed_page": "२४",
+  "uncertain": [
+   "'समाप्तो': the second akṣara read as the प्त ligature, which resembles स (alternative 'समासो') (crop passA/crops/p43_samapta-43.png)"
+  ],
+  "notes": [
+   "followed by a short rule; the rest of p. 24 is blank"
+  ],
+  "footnotes": []
  }
 ]
