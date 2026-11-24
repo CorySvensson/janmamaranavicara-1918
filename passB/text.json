@@ -525,5 +525,74 @@
    "quoted definition set off in two lines"
   ],
   "footnotes": []
+ },
+ {
+  "n": 39,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "सा च पुमादिमायान्तम् अध्वानम् अध्यास्ते ।",
+  "scan_page": [
+   25
+  ],
+  "printed_page": "6",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 40,
+  "printed_number": null,
+  "kind": "other",
+  "deva": "‘कञ्चुकतरङ्गोपशमात् शान्ता नाम कला उच्यते ।’",
+  "scan_page": [
+   25
+  ],
+  "printed_page": "6",
+  "uncertain": [],
+  "notes": [
+   "quoted definition set off in two lines"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 41,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "सा च शुद्धविद्यादिशक्त्यन्ते स्थिता इति ।",
+  "scan_page": [
+   25
+  ],
+  "printed_page": "6",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 42,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "एतदेव अण्डचतुष्टयं पार्थिवप्राकृतमायीयशा-क्तलक्षणम् ।",
+  "scan_page": [
+   25
+  ],
+  "printed_page": "6",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 43,
+  "printed_number": null,
+  "kind": "other",
+  "deva": "‘सर्वातीतत्वात् शिवतत्त्वे शान्त्यतीता ।’",
+  "scan_page": [
+   25
+  ],
+  "printed_page": "6",
+  "uncertain": [],
+  "notes": [
+   "quoted definition set off in one indented line"
+  ],
+  "footnotes": []
  }
 ]
