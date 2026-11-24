@@ -2422,5 +2422,83 @@
    "quotation continues on the next page"
   ],
   "footnotes": []
+ },
+ {
+  "n": 175,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "यस्मात्पूर्वं परे न्यस्तो येनात्मा ब्रह्मणि स्वयम् । स्मरणं तु कथं तस्य प्राणान्ते समुपस्थिते ॥’",
+  "scan_page": [
+   40
+  ],
+  "printed_page": "21",
+  "uncertain": [],
+  "notes": [
+   "'समुपस्थिते॥' printed without space; normalised"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 176,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "इति । श्रीरामभट्टारकेऽपि",
+  "scan_page": [
+   40
+  ],
+  "printed_page": "21",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 177,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "‘तावत्क्षेत्रं तथा तीर्थं यावद्ब्रह्मणि नो विशेत् । तद्विदित्वा श्वपाकोऽपि मत्समो नात्र संशयः ॥’",
+  "scan_page": [
+   40
+  ],
+  "printed_page": "21",
+  "uncertain": [],
+  "notes": [
+   "crop p40_yavad"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 178,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "इति । भगवता भेगिपतिनापि",
+  "scan_page": [
+   40
+  ],
+  "printed_page": "21",
+  "uncertain": [],
+  "notes": [
+   "sic: printed भेगिपतिना (expected भोगिपतिना)"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 179,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "‘तीर्थे श्वपचगृहे वा नष्टस्मृतिरपि परित्यजन्देहम् । ज्ञानसमकालमुक्तः कैवल्यं याति हतशोकः ॥’",
+  "scan_page": [
+   40
+  ],
+  "printed_page": "21",
+  "uncertain": [],
+  "notes": [
+   "āryā set in four stepped lines"
+  ],
+  "footnotes": [
+   {
+    "marker": "पं० ९",
+    "text": "क० पु० ज्ञानसत्त्वकालेति पाठः ।"
+   }
+  ]
  }
 ]
