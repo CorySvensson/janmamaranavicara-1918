@@ -248,5 +248,74 @@
   "uncertain": [],
   "notes": [],
   "footnotes": []
+ },
+ {
+  "n": 19,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "‘माया कला शुद्धविद्या रागकालौ नियन्त्रणा । षडेतान्यावृतिवशात्कञ्चुकानि मितात्मनः ॥",
+  "scan_page": [
+   23
+  ],
+  "printed_page": "4",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 20,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "एवं च पुद्गलस्यान्तर्मलः कञ्चुकवत्स्थितः । तुषवत्कञ्चुकानि स्युस्तस्माज्ज्ञानक्रियोज्झितः ॥’",
+  "scan_page": [
+   23
+  ],
+  "printed_page": "4",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 21,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "इति । सा च कला पुरुषस्य परिमितं कर्तृत्वं प्रकाश्य सुखदुःखमोहरूपं भोग्यम् अव्यक्तत्वं सृजति, ततोऽपि अष्टगुणं बुद्धितत्त्वम् उत्पन्नं, ततोऽपि सात्त्विकराजसतामसभेदभिन्नं त्रि-स्कन्धम् अहंकारतत्त्वम्, तत्र पूर्वस्मात् अहंका-रात् मनो जातं, अपरस्मात् इन्द्रियाणि, तृतीयात् तन्मात्राणि, एभ्यो भूतानि–इत्ये-वमयम् एकस्यैव आदिदेवस्य स्वातन्त्र्यमहिम्ना संसारे संसरतः परिमितप्रमातृताम् अवलम्ब-मानस्य तत्त्वप्रसरः, उक्तं च",
+  "scan_page": [
+   23
+  ],
+  "printed_page": "4",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 22,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "‘भूतानि तन्मात्रगणेन्द्रियाणि मूलं पुमान्कञ्चुकयुक्सुशुद्धम् । विद्यादिशक्त्यन्तमियान्स्वसंवित्-सिन्धोस्तरङ्गप्रसरप्रपञ्चः ॥’",
+  "scan_page": [
+   23
+  ],
+  "printed_page": "4",
+  "uncertain": [],
+  "notes": [
+   "four-line layout, one quarter per line; 'स्वसंवित्-' ends a line with a hyphen"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 23,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "तथा",
+  "scan_page": [
+   24
+  ],
+  "printed_page": "5",
+  "uncertain": [],
+  "notes": [
+   "lead-in standing alone at the top of the page"
+  ],
+  "footnotes": []
  }
 ]
