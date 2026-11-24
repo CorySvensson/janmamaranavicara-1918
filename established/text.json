@@ -1641,9 +1641,12 @@
   "notes": [
    "'मज्जैकार्धं' with reph and anusvāra over ध (crop passA/crops/p31_majja-31.png)",
    "sic: 'षट्वञ्च' as printed; compare d007: page reads 'षट्वञ्च' (pass A 'षट्श्च', pass B 'षड्वञ्च'; decision other: षट्वञ्च); p.31: ष + conjunct whose head is ट (stem with leftward foot, as certain ट in षट्पञ्च same page; no rightward bowl of certain ड in षड्विधे p.26) over a small व, then ञ्च identical to ञ्च of षट्पञ्च (not the single-diagonal श्च of शलाकाश्च p.29); printed 'षट्वञ्च' (sic); both passes wrong",
-   "[X] proofreader first: ट + stacked letter read as व; a stacked प not excluded (see compare/CROSSCHECK.md)"
+   "[X] X02: NO CHANGE, flag only: ट with a small closed letter stacked beneath, read as व (sic); a cramped stacked प not fully excluded (the sense would favour it): proofreader first."
   ],
-  "footnotes": []
+  "footnotes": [],
+  "decisions": [
+   "X02"
+  ]
  },
  {
   "n": 114,

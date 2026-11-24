@@ -8,8 +8,9 @@ recs = json.load(open('established/text.json', encoding='utf-8')); by = {r['n']:
 for x in rows:
     r = by[int(x['n'])]
     if r['deva'].count(x['established']) != 1:
-        if r['deva'].count(x['corrected_to']) == 1: continue   # already applied
+        if r['deva'].count(x['corrected_to']) == 1 and x['established'] != x['corrected_to']: continue   # already applied
         raise SystemExit(f"{x['id']}: word not found exactly once in unit {x['n']}")
+    if any(x['id'] in d for d in r.get('decisions', [])): continue   # idempotent
     r['deva'] = r['deva'].replace(x['established'], x['corrected_to'])
     r.setdefault('decisions', []).append(x['id'])
     r.setdefault('notes', []).append(f"[X] {x['id']}: {x['page_shows']}")
