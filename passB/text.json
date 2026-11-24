@@ -1632,5 +1632,76 @@
   "uncertain": [],
   "notes": [],
   "footnotes": []
+ },
+ {
+  "n": 119,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "इति । न च अपक्वकषायस्य कदाचिदपि उक्त-रूपम् आत्मज्ञानं भवति, तथा च",
+  "scan_page": [
+   34
+  ],
+  "printed_page": "15",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 120,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "‘मलिनो हि यथादर्शो रूपालोकस्य न क्षमः । तथा ह्यपक्वकरण आत्मज्ञानस्य न क्षमः ॥’",
+  "scan_page": [
+   34
+  ],
+  "printed_page": "15",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 121,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "इत्याद्युक्तम् । इत्यलं भूयसा उक्तेन ।",
+  "scan_page": [
+   34
+  ],
+  "printed_page": "15",
+  "uncertain": [],
+  "notes": [
+   "daṇḍas printed without preceding space; normalised to one space"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 122,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "एवम् असौ भगवान् स्वातन्त्र्यशक्तिमहिम्ना पशुदशाम् अव-लम्बमानो भोगोपदानप्रवणः संपूर्णदेहप्राण-बलः सन् उक्तेन षडध्वजालक्रमेण प्रबुद्धः शरीरपरिग्रहम् आसादयति, क्रमेण भुक्तेषु कर्मसु षडभिर्भावविकारैर्जरारोगादिभिः काय-यन्त्रे विघटमाने देहस्तम्भो वेपथुर्नाडीचक्रसं-कोचः क्वचिद्विपर्ययेण तद्विकासो मर्मभङ्गः शोष इत्यादि पूर्वसंस्थापनोपमर्दकं सर्वम् उप-पद्यते यावत् विनश्यति, विनाशश्च क्षणि-कोऽस्य यद्यपि तथापि स्थूलया वृत्त्या दशभि-र्दशभिरभिव्यक्तः प्रोक्तः ।",
+  "scan_page": [
+   34
+  ],
+  "printed_page": "15",
+  "uncertain": [
+   "'स्वातन्त्र्य': compact ligature after ता read as न्त्र्य (crop p34_svatantrya)"
+  ],
+  "notes": [
+   "sic: printed षडभिर्भाव (i-sign placed before भ, no virāma on ड) (expected षड्भिर्भाव) (crop p34_sadbhir)"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 123,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "तथाहि",
+  "scan_page": [
+   34
+  ],
+  "printed_page": "15",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
  }
 ]
