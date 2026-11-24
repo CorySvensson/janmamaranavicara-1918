@@ -2114,5 +2114,76 @@
    "quarter-verse quotation"
   ],
   "footnotes": []
+ },
+ {
+  "n": 153,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "इत्यादिना व्यासमुनिनापि एतदुक्तम् ।",
+  "scan_page": [
+   38
+  ],
+  "printed_page": "19",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 154,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "अथ कदाचित्परमेश्वरानुग्रहशक्तिपातपवि-त्रितः केनापि दीक्षादिना उपायेन संविदानन्द-विश्रान्तम् अद्वयं निजं रूपं परामृशति, ततः स्वरूपमालम्बते, यथोक्तं श्रीमालिनीविजये",
+  "scan_page": [
+   38
+  ],
+  "printed_page": "19",
+  "uncertain": [],
+  "notes": [
+   "new paragraph, indented"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 155,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "‘एवमस्यात्मनः काले कस्मिंश्चिद्योग्यतावशात् ।’",
+  "scan_page": [
+   38
+  ],
+  "printed_page": "19",
+  "uncertain": [],
+  "notes": [
+   "half-verse quotation"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 156,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "इत्युपक्रम्य",
+  "scan_page": [
+   38
+  ],
+  "printed_page": "19",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 157,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "‘तत्क्षणाद्वोपभोगाद्वा देहपाते शिवं व्रजेत् ।’",
+  "scan_page": [
+   38
+  ],
+  "printed_page": "19",
+  "uncertain": [],
+  "notes": [
+   "half-verse quotation"
+  ],
+  "footnotes": []
  }
 ]
