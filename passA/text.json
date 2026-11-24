@@ -3492,5 +3492,76 @@
    "introduces a quotation; no daṇḍa printed"
   ],
   "footnotes": []
+ },
+ {
+  "n": 243,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "‘विषसर्पाग्न्यपस्मारक्षुधात्यशनबन्धनैः । चण्डालोदकनिर्घातराजशासनतस्करैः ॥",
+  "scan_page": [
+   42
+  ],
+  "printed_page": "२३",
+  "uncertain": [
+   "'सर्पाग्न्य': conjunct after पा read as ग्न्य (crop passA/crops/p42_visa-42.png)"
+  ],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 244,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "निदाघशीतशकटल्लूतोषितमहाव्रजैः । ब्राह्मणम्लेच्छपाषण्डनिर्मूलोड्डामरकर्मैः ॥",
+  "scan_page": [
+   42
+  ],
+  "printed_page": "२३",
+  "uncertain": [
+   "'शकटल्लूतो': the akṣara after 'शकट' read as ल्लू; alternative 'लू' (crop passA/crops/p42_visa-42.png)",
+   "'महाव्रजैः': व्र or ब्र",
+   "'निर्मूलोड्डामर': conjunct read as ड्डा"
+  ],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 245,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "ये हताः पापकर्माणो मित्रद्रोहरताश्च ये । स्वामिद्रोहकृताश्चान्ये ये तथात्मोपघातकाः ॥",
+  "scan_page": [
+   42
+  ],
+  "printed_page": "२३",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 246,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "गुर्विण्यो दुश्चरित्राश्च प्रसवेन हताश्च याः । तेषामुद्धरणोपायो नान्योऽस्ति वरवर्णिनि ॥",
+  "scan_page": [
+   42
+  ],
+  "printed_page": "२३",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 247,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "विना यागं विना होमं विना मूर्तिपरिग्रहम् । विना महाजालविधिप्रयोगाहृतपुद्गलम् ॥",
+  "scan_page": [
+   42
+  ],
+  "printed_page": "२३",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
  }
 ]
