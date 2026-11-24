@@ -2902,5 +2902,35 @@
   "uncertain": [],
   "notes": [],
   "footnotes": []
+ },
+ {
+  "n": 203,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "अत एव उक्तं श्रीनिशाटने",
+  "scan_page": [
+   39
+  ],
+  "printed_page": "२०",
+  "uncertain": [],
+  "notes": [
+   "introduces a quotation; no daṇḍa printed"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 204,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "‘गोदोहमिषुपातं वा नयनोन्मीलनं च वा । सम्यग्युक्तः परे तत्त्वे न भूयो जन्मभाग्भवेत् ॥",
+  "scan_page": [
+   39
+  ],
+  "printed_page": "२०",
+  "uncertain": [],
+  "notes": [
+   "page ends with this verse; quotation continues on p. 21"
+  ],
+  "footnotes": []
  }
 ]
