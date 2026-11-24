@@ -2173,5 +2173,84 @@
   "uncertain": [],
   "notes": [],
   "footnotes": []
+ },
+ {
+  "n": 152,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "श्रुतिश्च",
+  "scan_page": [
+   35
+  ],
+  "printed_page": "१६",
+  "uncertain": [],
+  "notes": [
+   "introduces a quotation; no daṇḍa printed"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 153,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "‘द्वे ते चक्रे सूर्ये ब्रह्माण ऋतुथा विदुः । अथैकं चक्रं यद्गुहा तदद्धातय इद्विदुः ॥’",
+  "scan_page": [
+   35
+  ],
+  "printed_page": "१६",
+  "uncertain": [
+   "'ब्रह्माण': first akṣara read as ब्र; could be व्र (crop passA/crops/p35_dve-35.png)",
+   "'तदद्धातय': conjunct after 'तद' read as द्धा (crop passA/crops/p35_athaika-35.png)"
+  ],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 154,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "इति, अयमर्थः–हे सूर्ये भगवति आत्मशक्ते, ब्रह्माणः ब्रह्मवादिनः, ऋतुथा काले काले, ते तव संबन्धिनी, द्वे चक्रे विदुः चक्रमिव चक्रं परिवर्तसाधर्म्यात् शरीरमुच्यते तयोर्द्वित्वं वर्तमानभाविभेदात्, अतस्तयोरन्तरे कथितया युक्त्या यदेकमातिवाहिकाख्यं तत् गुहा गुप्तम् अनुपलक्ष्यम् इत्यर्थः, अत एव तदद्धातयः इत् विदुः योगिन एव जानन्ति इति तात्प-र्यम् ।",
+  "scan_page": [
+   35,
+   36
+  ],
+  "printed_page": "१६-१७",
+  "uncertain": [],
+  "notes": [
+   "page 17: running head 'श्रीमद्भट्टवामदेवाचार्यविरचितः ।', number '१७'",
+   "'इत्' printed with virāma before a space",
+   "dash after 'अयमर्थः' printed with spaces; recorded closed up"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 155,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "तथा च जाग्रदवस्थायां दृढकरणस्य प्रमातुरिन्द्रियाणि श्रोत्रादीनि शब्दादयश्च विषया भवन्ति, तथा प्रमेयसमये प्रचलितम् अन्तःकरणमिन्द्रियं यियासुता च विषयः, तामेव यियासुताम् अधिकृत्य प्रवरमुनिः पारा-शर्यः समाधितवान्",
+  "scan_page": [
+   36
+  ],
+  "printed_page": "१७",
+  "uncertain": [],
+  "notes": [
+   "introduces a quotation; no daṇḍa printed"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 156,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "‘यं यं वापि स्मरन्भावं त्यजत्यन्ते कलेवरम् । तं तमेवैति कौन्तेय सदा तद्भावभावितः ॥’",
+  "scan_page": [
+   36
+  ],
+  "printed_page": "१७",
+  "uncertain": [],
+  "notes": [
+   "set in smaller type"
+  ],
+  "footnotes": []
  }
 ]
