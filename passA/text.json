@@ -3578,5 +3578,76 @@
    "half-verse closing the quotation with a single daṇḍa and ’; page ends here"
   ],
   "footnotes": []
+ },
+ {
+  "n": 249,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "इति ।",
+  "scan_page": [
+   43
+  ],
+  "printed_page": "२४",
+  "uncertain": [],
+  "notes": [
+   "page 24: running head 'जन्ममरणविचारः ।', number '२४'"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 250,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "तदयं तावत् ऊर्ध्वशासनवर्तिनां क्रमः ।",
+  "scan_page": [
+   43
+  ],
+  "printed_page": "२४",
+  "uncertain": [],
+  "notes": [
+   "daṇḍa printed closed up; normalised to one space"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 251,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "इतरेषां तु स्वशास्त्रसमयोपन्यस्तानुष्ठानमेव श्रे-यः, तदलमनेन ।",
+  "scan_page": [
+   43
+  ],
+  "printed_page": "२४",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 252,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "एवं समनन्तरोदीरितया नीत्या जन्ममरणप्रबन्धसंबन्धम् अवधार्य, अ-कृत्रिमस्वरूपपरामर्शनेन जीवन्मुक्तिमासाद्य कृतकृत्यतामालम्बन्ते सन्तः ।",
+  "scan_page": [
+   43
+  ],
+  "printed_page": "२४",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 253,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "यथोक्तम्",
+  "scan_page": [
+   43
+  ],
+  "printed_page": "२४",
+  "uncertain": [],
+  "notes": [
+   "introduces a quotation; no daṇḍa printed"
+  ],
+  "footnotes": []
  }
 ]
