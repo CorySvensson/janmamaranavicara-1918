@@ -3080,5 +3080,79 @@
   "uncertain": [],
   "notes": [],
   "footnotes": []
+ },
+ {
+  "n": 215,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "यत्र यत्राश्रमे चैव निवसेत्संयतेन्द्रियः । स्वदेहस्थं स्मरेन्नित्यं स्वमन्त्रं न्यस्तविग्रहः ॥",
+  "scan_page": [
+   40
+  ],
+  "printed_page": "२१",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 216,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "देहसंन्यासकाले तु विश्रान्तो यत्र कुत्रचित् । प्रयाति पदमाद्यं वै समुत्क्रान्तः स्वविग्रहम् ॥’",
+  "scan_page": [
+   40
+  ],
+  "printed_page": "२१",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 217,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "इति ।",
+  "scan_page": [
+   40
+  ],
+  "printed_page": "२१",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 218,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "अन्यत्रापि",
+  "scan_page": [
+   40
+  ],
+  "printed_page": "२१",
+  "uncertain": [],
+  "notes": [
+   "introduces a quotation; no daṇḍa printed"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 219,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "‘शरीरमेवायतनं नान्यदायतनं व्रजेत् । तीर्थमेकं श्रयेन्मन्त्रमन्यतीर्थानि वर्जयेत् ॥’",
+  "scan_page": [
+   40
+  ],
+  "printed_page": "२१",
+  "uncertain": [],
+  "notes": [
+   "followed by a rule separating the footnotes"
+  ],
+  "footnotes": [
+   {
+    "marker": "पं० १९",
+    "text": "पं० १९ क० पु० मूलादर्शपुस्तके ‘कन्यकायतनं’ इत्येवंविधः पाठोऽ-संगतार्थः संदृश्यते ।"
+   }
+  ]
  }
 ]
