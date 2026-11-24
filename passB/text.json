@@ -2660,5 +2660,59 @@
    "half-verse closing the quotation"
   ],
   "footnotes": []
+ },
+ {
+  "n": 191,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "इति । श्रीमतरहस्यतिलकेऽपि उत्तमनयाधि-कारिणां संवृतनिजसदाचाराणां लोकप्रसि-द्धिरक्षायै तदाचारापरित्यागोऽपि आम्नातः, तथाहि",
+  "scan_page": [
+   41
+  ],
+  "printed_page": "22",
+  "uncertain": [],
+  "notes": [
+   "'श्रीमतरहस्य' printed thus, without द् (crop p41_srimata)"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 192,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "‘लोकाचारस्य विच्छेदो न कर्तव्यः कदाचन । गुह्यं गुह्यतरं कार्यं बाह्यं बाह्यान्तरं तथा ॥’",
+  "scan_page": [
+   41
+  ],
+  "printed_page": "22",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 193,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "इति । अनयोश्च पक्षयोरेकतरपक्षावलम्बने प्रवरगुरव एव प्रमाणम् ।",
+  "scan_page": [
+   41
+  ],
+  "printed_page": "22",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 194,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "पित्रुद्देशेन च यागज-पहोमोपवासादि गुरुमाराध्य अवश्यं विधात-व्यम् इत्युक्तम् श्रीमहाकुले",
+  "scan_page": [
+   41
+  ],
+  "printed_page": "22",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
  }
 ]
