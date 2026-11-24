@@ -2453,5 +2453,59 @@
    "quotation set indented in two lines with a line-break hyphen after 'तस्मिन्नात'"
   ],
   "footnotes": []
+ },
+ {
+  "n": 171,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "इत्यादिश्रुतावुक्ताः ।",
+  "scan_page": [
+   37
+  ],
+  "printed_page": "१८",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 172,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "अन्यत्रापि",
+  "scan_page": [
+   37
+  ],
+  "printed_page": "१८",
+  "uncertain": [],
+  "notes": [
+   "introduces a quotation; no daṇḍa printed"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 173,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "‘संभवो जन्म सत्ता च मृतिश्चाथ यियासुता । एताः पञ्च शरीरस्य परिणामविपत्तयः ॥’",
+  "scan_page": [
+   37
+  ],
+  "printed_page": "१८",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 174,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "इत्युक्तम् ।",
+  "scan_page": [
+   37
+  ],
+  "printed_page": "१८",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
  }
 ]
