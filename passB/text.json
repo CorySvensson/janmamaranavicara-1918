@@ -1775,5 +1775,33 @@
   "uncertain": [],
   "notes": [],
   "footnotes": []
+ },
+ {
+  "n": 129,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "इति । श्रुतिश्च",
+  "scan_page": [
+   35
+  ],
+  "printed_page": "16",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 130,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "‘द्वे ते चक्रे सूर्ये ब्रह्माण ऋतुथा विदुः । अथैकं चक्रं यद्गुहा तदद्धातय इद्विदुः ॥’",
+  "scan_page": [
+   35
+  ],
+  "printed_page": "16",
+  "uncertain": [],
+  "notes": [
+   "crops p35_sruti, p35_sruti2"
+  ],
+  "footnotes": []
  }
 ]
