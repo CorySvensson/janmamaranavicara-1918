@@ -2565,5 +2565,25 @@
   "uncertain": [],
   "notes": [],
   "footnotes": []
+ },
+ {
+  "n": 185,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "‘शरीरमेवायतनं नान्यदायतनं व्रजेत् । तीर्थमेकं श्रयेन्मन्त्रमन्यतीर्थानि वर्जयेत् ॥’",
+  "scan_page": [
+   40
+  ],
+  "printed_page": "21",
+  "uncertain": [],
+  "notes": [
+   "footnote line 19 of the page refers to this verse"
+  ],
+  "footnotes": [
+   {
+    "marker": "पं० १९",
+    "text": "क० पु० मूलादर्शपुस्तके ‘कन्यकायतनं’ इत्येवंविधः पाठोऽ-संगतार्थः संदृश्यते ।"
+   }
+  ]
  }
 ]
