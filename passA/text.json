@@ -763,5 +763,80 @@
    "introduces verses; no daṇḍa printed"
   ],
   "footnotes": []
+ },
+ {
+  "n": 55,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "‘पदमन्त्रवर्णमेकं पुरषोडशकं धरेति च निवृत्तिः । तत्त्वार्णमग्निनयनं रसशरपुरमस्त्रमन्त्रपदमन्या ॥",
+  "scan_page": [
+   26
+  ],
+  "printed_page": "७",
+  "uncertain": [
+   "'मस्त्रमन्त्र': conjunct read as स्त्र (crop passA/crops/p26_arya1-26.png)"
+  ],
+  "notes": [
+   "each verse printed in four lines, even lines indented"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 56,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "मुनितत्त्वार्णं द्विकपद-मन्त्रं वस्वक्षिभुवनमपरकला । अग्न्यर्णतत्त्वमेकक-पदमन्त्रं सैकभुवनमिति तुर्या ॥",
+  "scan_page": [
+   26
+  ],
+  "printed_page": "७",
+  "uncertain": [],
+  "notes": [
+   "crop passA/crops/p26_arya2-26.png"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 57,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "षोडश वर्णाः पदमन्त्र-तत्त्वमेकं च शान्त्यतीतेयम् ॥’",
+  "scan_page": [
+   26
+  ],
+  "printed_page": "७",
+  "uncertain": [],
+  "notes": [
+   "line-break hyphen after 'पदमन्त्र' printed faintly as a raised dot (crop passA/crops/p26_arya2-26.png); half-verse closed with ॥’"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 58,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "इति ।",
+  "scan_page": [
+   26
+  ],
+  "printed_page": "७",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 59,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "तदेवम् आणवीं वृत्तिम् आलम्ब्य भगवान् विचित्रैः जात्यायुर्भोगैः जरायुज-अण्डज-उद्भेदज-स्वेदजादिजातं प्रादुर्भाव-यति ।",
+  "scan_page": [
+   26
+  ],
+  "printed_page": "७",
+  "uncertain": [],
+  "notes": [
+   "hyphens in 'अण्डज-उद्भेदज-स्वेदज' printed mid-line; the one after 'जरायुज' falls at a line end"
+  ],
+  "footnotes": []
  }
 ]
