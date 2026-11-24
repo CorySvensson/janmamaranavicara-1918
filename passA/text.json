@@ -987,5 +987,76 @@
    "page 9: running head 'श्रीमद्भट्टवामदेवाचार्यविरचितः ।', number '९'"
   ],
   "footnotes": []
+ },
+ {
+  "n": 70,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "उक्तं श्रीचिल्लाचक्रेश्वरमते",
+  "scan_page": [
+   28
+  ],
+  "printed_page": "९",
+  "uncertain": [],
+  "notes": [
+   "introduces a quotation; no daṇḍa printed"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 71,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "‘सोमसूर्यरसोल्लासपरस्परनिघर्षणात् । जातवेदसि संजाते मध्यधामविकासिनि ॥",
+  "scan_page": [
+   28
+  ],
+  "printed_page": "९",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 72,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "वीरारुणपरीणामवशादङ्कुरसंभवः । एकरात्रोषितं रेतः सिक्तं कलिलतां व्रजेत् ॥",
+  "scan_page": [
+   28
+  ],
+  "printed_page": "९",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 73,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "वुद्बुदं सप्तरात्रेण पेशी मासेन जायते । द्वितीये मासि च घनस्तृतीयेऽग्निपरिग्रहः ॥",
+  "scan_page": [
+   28
+  ],
+  "printed_page": "९",
+  "uncertain": [],
+  "notes": [
+   "'वुद्बुदं' printed with initial व, whereas the prose above prints 'बुद्बुदम्' with ब (crops passA/crops/p28_budbuda1-28.png, passA/crops/p28_budbuda2-28.png)"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 74,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "चतुर्थे व्यङ्गताङ्गानां चेतना पञ्चमे भवेत् । षष्ठे सर्वाङ्गसंभेदः सप्तमे चलनोद्गमः ॥",
+  "scan_page": [
+   28
+  ],
+  "printed_page": "९",
+  "uncertain": [],
+  "notes": [
+   "'व्यङ्गताङ्गानां' as printed (crop passA/crops/p28_months-28.png)"
+  ],
+  "footnotes": []
  }
 ]
