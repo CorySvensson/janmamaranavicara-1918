@@ -143,5 +143,156 @@
   "uncertain": [],
   "notes": [],
   "footnotes": []
+ },
+ {
+  "n": 11,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "तथा च आहुः",
+  "scan_page": [
+   21
+  ],
+  "printed_page": "२",
+  "uncertain": [],
+  "notes": [
+   "introduces a quotation; no daṇḍa printed"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 12,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "‘अतिदुर्घटकारित्वात्स्वाच्छन्द्यान्निर्मलादसौ । स्वात्मप्रच्छादनक्रीडापण्डितः परमेश्वरः ॥",
+  "scan_page": [
+   21
+  ],
+  "printed_page": "२",
+  "uncertain": [],
+  "notes": [
+   "first of two quoted verses inside one pair of quotation marks"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 13,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "अनावृते स्वरूपेऽपि यदात्माच्छादनं विभोः । सैवाविद्या यतो भेद एतावान्विश्ववृत्तिकः ॥’",
+  "scan_page": [
+   21
+  ],
+  "printed_page": "२",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 14,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "इति ।",
+  "scan_page": [
+   21
+  ],
+  "printed_page": "२",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 15,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "न च एतावता भगवतो देशकालाका-रोपाधिविरहितनिरतिशयानन्दपरिस्पन्दात्म-कस्य काचिदपि क्षतिः प्रत्युत परममहिम्नः परिपुष्टिरित्युक्तम् ।",
+  "scan_page": [
+   21
+  ],
+  "printed_page": "२",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 16,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "‘अस्थास्यदेकरूपेण वपुषा चेन्महेश्वरः । महेश्वरत्वं संवित्त्वं तदत्यक्ष्यद्घटादिवत् ॥’",
+  "scan_page": [
+   21
+  ],
+  "printed_page": "२",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 17,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "परिच्छिन्नप्रकाशत्वं जडस्य किल लक्षणम् । जडाद्विलक्षणो बोधो यतो न परिमीयते ॥",
+  "scan_page": [
+   22
+  ],
+  "printed_page": "३",
+  "uncertain": [],
+  "notes": [
+   "page begins with this verse; no opening quotation mark printed although the following verse closes with ’ (the quotation on p. 2 is already closed with ॥’)"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 18,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "तेन बोधमहासिन्धोरुल्लासिन्यः स्वशक्तयः । आश्रयन्त्यूर्मय इव स्वात्मसंघट्टचित्रताम् ॥’",
+  "scan_page": [
+   22
+  ],
+  "printed_page": "३",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 19,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "इत्यादि ।",
+  "scan_page": [
+   22
+  ],
+  "printed_page": "३",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 20,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "तदेवम् असौ भगवान् स्वमाया-शक्त्याख्येन अव्यभिचरितस्वातन्त्र्यशक्तिम-हिम्ना स्वात्मनैव आत्मानं संकुचितमिव अव-भासयन् विज्ञानाकलः प्रलयाकलः सकलश्च संपद्यते ।",
+  "scan_page": [
+   22
+  ],
+  "printed_page": "३",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 21,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "तत्र आणवेन एकेनैव मलेन संयुक्तो विज्ञानाकल उच्यते, द्वाभ्याम् आणवमायी-याभ्याम् अपवेद्यः प्रलयाकलः, त्रिभिराणव-मायीयकार्मैः संवेद्यः तैरेव कलादि-धरण्यन्त-तत्त्वमयः सकलः, तदर्थमेव अयमर्थसर्गः ।",
+  "scan_page": [
+   22
+  ],
+  "printed_page": "३",
+  "uncertain": [],
+  "notes": [
+   "'कलादि-धरण्यन्त' : hyphen printed mid-line; the hyphen after 'धरण्यन्त' is a line-break hyphen"
+  ],
+  "footnotes": []
  }
 ]
