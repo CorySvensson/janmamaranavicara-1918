@@ -2908,5 +2908,74 @@
    "half-verse closing the quotation"
   ],
   "footnotes": []
+ },
+ {
+  "n": 209,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "इति । तदयं तावत् ऊर्ध्वशासनवर्तिनां क्रमः ।",
+  "scan_page": [
+   43
+  ],
+  "printed_page": "24",
+  "uncertain": [],
+  "notes": [
+   "'क्रमः।' printed without space; normalised"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 210,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "इतरेषां तु स्वशास्त्रसमयोपन्यस्तानुष्ठानमेव श्रे-यः, तदलमनेन ।",
+  "scan_page": [
+   43
+  ],
+  "printed_page": "24",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 211,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "एवं समनन्तरोदीरितया नीत्या जन्ममरणप्रबन्धसंबन्धम् अवधार्य, अ-कृत्रिमस्वरूपपरामर्शनेन जीवन्मुक्तिमासाद्य कृतकृत्यतामालम्बन्ते सन्तः ।",
+  "scan_page": [
+   43
+  ],
+  "printed_page": "24",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 212,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "यथोक्तम्",
+  "scan_page": [
+   43
+  ],
+  "printed_page": "24",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 213,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "‘विदितमतिसतत्त्वाः संविदम्भोनिधाना-दचलहृदयवीर्याकर्षनिष्पीडनोत्थम् । अमृतमिति निगीर्णे कालकूटेऽपि देवा यदि पिबत तदानीं निश्चितं वः शिवत्वम् ॥’",
+  "scan_page": [
+   43
+  ],
+  "printed_page": "24",
+  "uncertain": [],
+  "notes": [
+   "four-line layout, even lines indented; line-break hyphen after 'निधाना'"
+  ],
+  "footnotes": []
  }
 ]
