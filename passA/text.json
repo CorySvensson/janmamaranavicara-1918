@@ -2765,5 +2765,75 @@
    "introduces a quotation; no daṇḍa printed"
   ],
   "footnotes": []
+ },
+ {
+  "n": 193,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "‘ये तु तत्त्वावतीर्णानां शङ्कराज्ञानुवर्तिनाम् । स्वयंभूमुनिदेवर्षिमनुजादिभुवां गृहे ॥",
+  "scan_page": [
+   39
+  ],
+  "printed_page": "२०",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 194,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "मृतास्ते तत्पुरं प्राप्य पुरेशैर्दीक्षिताः क्रमात् । मर्त्येऽवतीर्य वा नावा प्रयान्ति परमं पदम् ॥",
+  "scan_page": [
+   39
+  ],
+  "printed_page": "२०",
+  "uncertain": [],
+  "notes": [
+   "daṇḍa after 'क्रमात्' printed closed up"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 195,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "तत्र स्वयंभुवो द्वेधा केऽप्यनुग्रहतत्पराः । केऽपि स्वकार्येणायाताः पूर्वे निर्वाणदायिनः ॥’",
+  "scan_page": [
+   39
+  ],
+  "printed_page": "२०",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 196,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "इति ।",
+  "scan_page": [
+   39
+  ],
+  "printed_page": "२०",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 197,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "तत्रापि न सर्वस्य मोक्ष इत्युक्तम्,",
+  "scan_page": [
+   39
+  ],
+  "printed_page": "२०",
+  "uncertain": [],
+  "notes": [
+   "comma printed with a space after 'इत्युक्तम्'; recorded closed up",
+   "introduces a quotation; no daṇḍa printed"
+  ],
+  "footnotes": []
  }
 ]
