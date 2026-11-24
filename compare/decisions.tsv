@@ -1,0 +1,3 @@
+id	unit_A	unit_B	passA	passB	decision	evidence	crops
+d001	5	5	निरति-शयस्वातन्त्र्यसीमनि	निराति-शयस्वातन्त्र्यसीमनि	A	p.20 line-end 'निरति-': र carries no ā-stroke (only the i-sign of ति follows)	d001.png
+d002	64	53	तद्वशाद्द्वादशादूर्ध्वं	तद्वशाद्वादशादूर्ध्वं	B	p.27: after शा one द्व ligature of same height and form as तद्व and certain द्वि (द्विविध, same page), not a three-tier द्द्व; printed 'तद्वशाद्वादशा' (sic, expected द्द्व)	d002.png; d002_zoom.png; cmp_d002_dvi.png; cmp_d002_side.png
