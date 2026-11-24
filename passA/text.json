@@ -1961,5 +1961,80 @@
    "page ends with this verse"
   ],
   "footnotes": []
+ },
+ {
+  "n": 138,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "इति ।",
+  "scan_page": [
+   34
+  ],
+  "printed_page": "१५",
+  "uncertain": [],
+  "notes": [
+   "page 15: running head 'श्रीमद्भट्टवामदेवाचार्यविरचितः ।', number '१५'"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 139,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "न च अपक्वकषायस्य कदाचिदपि उक्त-रूपम् आत्मज्ञानं भवति, तथा च",
+  "scan_page": [
+   34
+  ],
+  "printed_page": "१५",
+  "uncertain": [],
+  "notes": [
+   "introduces a quotation; no daṇḍa printed"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 140,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "‘मलिनो हि यथादर्शो रूपालोकस्य न क्षमः । तथा ह्यपक्वकरण आत्मज्ञानस्य न क्षमः ॥’",
+  "scan_page": [
+   34
+  ],
+  "printed_page": "१५",
+  "uncertain": [],
+  "notes": [
+   "crop passA/crops/p34_top-34.png"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 141,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "इत्याद्युक्तम् ।",
+  "scan_page": [
+   34
+  ],
+  "printed_page": "१५",
+  "uncertain": [],
+  "notes": [
+   "daṇḍa printed closed up; normalised to one space"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 142,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "इत्यलं भूयसा उक्तेन ।",
+  "scan_page": [
+   34
+  ],
+  "printed_page": "१५",
+  "uncertain": [],
+  "notes": [
+   "daṇḍa printed closed up; normalised to one space"
+  ],
+  "footnotes": []
  }
 ]
