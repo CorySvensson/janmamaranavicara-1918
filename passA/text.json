@@ -71,5 +71,77 @@
   "uncertain": [],
   "notes": [],
   "footnotes": []
+ },
+ {
+  "n": 6,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "तस्य प्रकाशरूपता चिच्छक्तिः, स्वातन्त्र्यम् आन-न्दशक्तिः, तच्चमत्कारः इच्छाशक्तिः, आमर्शा-त्मकता ज्ञानशक्तिः, सर्वाकारयोगित्वं क्रिया-शक्तिः इति ।",
+  "scan_page": [
+   20,
+   21
+  ],
+  "printed_page": "१-२",
+  "uncertain": [],
+  "notes": [
+   "printed p. 1 carries no page number; p. 2 numbered '२' with running head 'जन्ममरणविचारः ।'"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 7,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "इत्थं सर्वशक्तियोगेऽपि आ-भिमुख्याभिः शक्तिभिरुपचर्यते, स च भग-वान् स्वातन्त्र्यशक्तिमहिम्ना स्वात्मानं संकुचि-तमिव आभासयन् ‘अणुः’ इति उच्यते ।",
+  "scan_page": [
+   21
+  ],
+  "printed_page": "२",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 8,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "यथोक्तम्",
+  "scan_page": [
+   21
+  ],
+  "printed_page": "२",
+  "uncertain": [],
+  "notes": [
+   "introduces a quotation; no daṇḍa printed"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 9,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "‘व्यापको हि शिवः स्वेच्छाक्लृप्तसंकोचमुद्रणात् । विचित्रफलकर्मौघवशात्तत्तच्छरीरभाक् ॥’",
+  "scan_page": [
+   21
+  ],
+  "printed_page": "२",
+  "uncertain": [
+   "स्वेच्छाक्लृप्त: the conjunct after 'स्वेच्छा' read as क्लृ + प्त; crop passA/crops/p21_vyapako-21.png"
+  ],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 10,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "इति, निजस्वरूपगोपनकेलिलोलम् एवं माहे-शशक्तिपरिस्पन्दं प्रवरगुरवः प्रतिपेदिरे ।",
+  "scan_page": [
+   21
+  ],
+  "printed_page": "२",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
  }
 ]
