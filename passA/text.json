@@ -3423,5 +3423,74 @@
    "introduces a quotation; no daṇḍa printed"
   ],
   "footnotes": []
+ },
+ {
+  "n": 238,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "‘तनुवित्ताश्च ये मर्त्या गुरुमन्त्रपरायणाः । विशेषेण महायागपूजनं प्रति न क्षमाः ॥",
+  "scan_page": [
+   42
+  ],
+  "printed_page": "२३",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 239,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "सिद्धलिङ्गं तदा तेषां पित्रर्थं पूजयेद्बुधः । उचितं पूजनं तत्र देवानामपि दुर्लभम् ॥",
+  "scan_page": [
+   42
+  ],
+  "printed_page": "२३",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 240,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "कुलान्युद्धरते तत्र दश पूर्वापराण्यपि ।’",
+  "scan_page": [
+   42
+  ],
+  "printed_page": "२३",
+  "uncertain": [],
+  "notes": [
+   "half-verse closing the quotation with a single daṇḍa and ’"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 241,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "इति ।",
+  "scan_page": [
+   42
+  ],
+  "printed_page": "२३",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 242,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "श्रीभागेशमतेऽपि",
+  "scan_page": [
+   42
+  ],
+  "printed_page": "२३",
+  "uncertain": [],
+  "notes": [
+   "introduces a quotation; no daṇḍa printed"
+  ],
+  "footnotes": []
  }
 ]
