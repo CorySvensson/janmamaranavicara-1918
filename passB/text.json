@@ -454,5 +454,76 @@
   "uncertain": [],
   "notes": [],
   "footnotes": []
+ },
+ {
+  "n": 34,
+  "printed_number": null,
+  "kind": "other",
+  "deva": "‘निवर्तन्ते यतस्तत्त्ववर्गाः सा निवृत्तिर्नाम कला ।’",
+  "scan_page": [
+   25
+  ],
+  "printed_page": "6",
+  "uncertain": [],
+  "notes": [
+   "quoted prose definition set off in two centred lines"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 35,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "सा च पृथिव्यामेव व्यवस्थिता ।",
+  "scan_page": [
+   25
+  ],
+  "printed_page": "6",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 36,
+  "printed_number": null,
+  "kind": "other",
+  "deva": "‘कारणत्वे पूरणाप्यायकारित्वात् प्रतिष्ठा नाम कला उच्यते ।’",
+  "scan_page": [
+   25
+  ],
+  "printed_page": "6",
+  "uncertain": [],
+  "notes": [
+   "quoted definition set off in two lines"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 37,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "सा च जलादिमूलान्तं व्याप्य व्यवस्थिता ।",
+  "scan_page": [
+   25
+  ],
+  "printed_page": "6",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 38,
+  "printed_number": null,
+  "kind": "other",
+  "deva": "‘वेद्यविलये संविदाधिक्यात् विद्या नाम कला ।’",
+  "scan_page": [
+   25
+  ],
+  "printed_page": "6",
+  "uncertain": [],
+  "notes": [
+   "quoted definition set off in two lines"
+  ],
+  "footnotes": []
  }
 ]
