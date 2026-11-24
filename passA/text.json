@@ -1127,5 +1127,79 @@
    "below this verse the signature mark '२' is printed at the foot of the page (not part of the text)"
   ],
   "footnotes": []
+ },
+ {
+  "n": 80,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "स्वेदक्लेदोपकरणं गर्भहेतुरथार्तवम् । एवं शरीरमासाद्य षाट्कोशं तत्परिग्रहात् ॥",
+  "scan_page": [
+   29
+  ],
+  "printed_page": "१०",
+  "uncertain": [],
+  "notes": [
+   "page 10: running head 'जन्ममरणविचारः ।', number '१०'",
+   "crop passA/crops/p29_kosa-29.png"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 81,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "अनपेक्ष्य निजं भावं पुमान्भावानपेक्षते ॥’",
+  "scan_page": [
+   29
+  ],
+  "printed_page": "१०",
+  "uncertain": [],
+  "notes": [
+   "single line (half-verse) closing the quotation"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 82,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "इति ।",
+  "scan_page": [
+   29
+  ],
+  "printed_page": "१०",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 83,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "अयमेव च अर्थो निरुक्तिकृतापि",
+  "scan_page": [
+   29
+  ],
+  "printed_page": "१०",
+  "uncertain": [],
+  "notes": [
+   "introduces a quotation; no daṇḍa printed"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 84,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "‘उक्तपार्थिवान् अष्टौ गुणान् विद्यात्, त्रीन् मातृतः त्रीन् पितृतः’",
+  "scan_page": [
+   29
+  ],
+  "printed_page": "१०",
+  "uncertain": [],
+  "notes": [
+   "quoted prose set indented; no daṇḍa printed"
+  ],
+  "footnotes": []
  }
 ]
