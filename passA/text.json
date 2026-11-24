@@ -2694,5 +2694,76 @@
    "crop passA/crops/p38_satvata-38.png"
   ],
   "footnotes": []
+ },
+ {
+  "n": 188,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "मुनिप्रणीताद्द्विगुणं तदेव परिकीर्तितम् । सिद्धावतारिताद्देवात्तदेव त्रिगुणं स्मृतम् ॥",
+  "scan_page": [
+   38
+  ],
+  "printed_page": "१९",
+  "uncertain": [
+   "'सिद्धावतारिताद्देवा': conjunct after 'ता' read as द्दे (crop passA/crops/p38_siddha-38.png)"
+  ],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 189,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "चतुर्गुणं स्वयं व्यक्ताद्देहान्ते भावितात्मनाम् । फलं सायुज्यतापूर्वं विज्ञेयं तु क्रमात्ततः ॥",
+  "scan_page": [
+   39
+  ],
+  "printed_page": "२०",
+  "uncertain": [],
+  "notes": [
+   "page 20: running head 'जन्ममरणविचारः ।', number '२०'"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 190,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "दुष्टेन्द्रियवशाच्चित्तं नृणां यत्कल्मषेरितम् । तदन्तकाले संशुद्धिं याति नारायणालये ॥’",
+  "scan_page": [
+   39
+  ],
+  "printed_page": "२०",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 191,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "इति ।",
+  "scan_page": [
+   39
+  ],
+  "printed_page": "२०",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 192,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "श्रीमदमृतेशशिखायामपि",
+  "scan_page": [
+   39
+  ],
+  "printed_page": "२०",
+  "uncertain": [],
+  "notes": [
+   "introduces a quotation; no daṇḍa printed"
+  ],
+  "footnotes": []
  }
 ]
