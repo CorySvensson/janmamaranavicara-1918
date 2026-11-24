@@ -1682,5 +1682,59 @@
   "uncertain": [],
   "notes": [],
   "footnotes": []
+ },
+ {
+  "n": 118,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "इत्युक्तम् ।",
+  "scan_page": [
+   31
+  ],
+  "printed_page": "१२",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 119,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "तदेतत् विभागेन बीभत्सदर्शनं वैराग्यमुनिभिरगायि, तथा चाहुः",
+  "scan_page": [
+   31
+  ],
+  "printed_page": "१२",
+  "uncertain": [],
+  "notes": [
+   "introduces a quotation; no daṇḍa printed"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 120,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "‘अस्थिस्थूणं स्नायुयुतं मांसशोणितलेपनम् । चर्मावनद्धं दुर्गन्धि पूर्णं मूत्रपुरीषयोः ॥",
+  "scan_page": [
+   31
+  ],
+  "printed_page": "१२",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 121,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "जराशोकसमाविष्टं रोगायतनमातुरम् । रजस्वलमनित्यं च भूतावासमिमं त्यजेत् ॥’",
+  "scan_page": [
+   31
+  ],
+  "printed_page": "१२",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
  }
 ]
