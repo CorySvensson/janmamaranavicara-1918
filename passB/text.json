@@ -1703,5 +1703,77 @@
   "uncertain": [],
   "notes": [],
   "footnotes": []
+ },
+ {
+  "n": 124,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "‘बाल्यं वृद्धिर्बलं प्रज्ञा त्वक्चक्षुः श्रोत्रमिन्द्रियम् । आसनं शयनं पुंसां दशभिर्दशभिर्व्रजेत् ॥’",
+  "scan_page": [
+   34
+  ],
+  "printed_page": "15",
+  "uncertain": [],
+  "notes": [
+   "'श्रोत्रमिन्द्रियम्।' printed without space before daṇḍa"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 125,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "इत्युक्तं । ततश्च तस्मिन् शरीरयन्त्रे विघटिते सा संवित् प्राणनात्मताम् अवलम्ब्य आति-वाहिकेन देहेन देहान्तरं नीयते, ततश्च आ-तिवाहिकं शरीरकं भूतभविष्यद्देहान्तराले यु-ग्यस्थानीयं संभवति यदारूढोऽसौ पुद्गलः शरीरान्तरासङ्गम् अनुभवति, उक्तं च कोश-भाष्ये",
+  "scan_page": [
+   34,
+   35
+  ],
+  "printed_page": "15-16",
+  "uncertain": [],
+  "notes": [
+   "'इत्युक्तं ।' anusvāra before daṇḍa as printed"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 126,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "‘मृत्यूपपत्तिभवयोरन्तरा भवतीह यः । गम्यदेशानुषक्तत्वादुपपन्नोऽन्तराभवः ॥",
+  "scan_page": [
+   35
+  ],
+  "printed_page": "16",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 127,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "व्रीहिसंतानसाधर्म्यादविच्छिन्नसमुद्भवः । प्रतिविम्बमसिद्धित्वादसाम्याच्च निदर्शनात् ॥",
+  "scan_page": [
+   35
+  ],
+  "printed_page": "16",
+  "uncertain": [],
+  "notes": [
+   "'प्रतिविम्ब' with व as printed (crop p35_kosa)"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 128,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "स पुनर्मरणात्पूर्वमुपपत्तिक्षणात्परम् । स्वजातिशुद्धकर्माक्षदृश्यकर्मविवेकवान् ॥’",
+  "scan_page": [
+   35
+  ],
+  "printed_page": "16",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
  }
 ]
