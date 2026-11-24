@@ -2835,5 +2835,72 @@
    "introduces a quotation; no daṇḍa printed"
   ],
   "footnotes": []
+ },
+ {
+  "n": 198,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "‘पशुमात्रस्य सालोक्यं सामीप्यं दीक्षितस्य तु । तत्परस्य तु सायुज्यमित्याज्ञा पारमेश्वरी ॥",
+  "scan_page": [
+   39
+  ],
+  "printed_page": "२०",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 199,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "यस्तूर्ध्वशास्त्रगस्तत्र त्यक्तास्थः संशयेन सः । व्रजेदायतनं नैव स फलं किंचिदश्नुते ॥",
+  "scan_page": [
+   39
+  ],
+  "printed_page": "२०",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 200,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "दीक्षायतनविज्ञानद्वेषिणो ये तु चेतसा । आचरन्ति च तत्ते वै सर्वे निरयगामिनः ॥",
+  "scan_page": [
+   39
+  ],
+  "printed_page": "२०",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 201,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "ये च स्वभ्यस्तविज्ञानमयाः शिवमया हि ते । जीवन्मुक्ता न तेषां स्यान्मृतौ कापि विचारणा ॥’",
+  "scan_page": [
+   39
+  ],
+  "printed_page": "२०",
+  "uncertain": [],
+  "notes": [
+   "double daṇḍa printed closed up to 'विचारणा'"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 202,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "इति ।",
+  "scan_page": [
+   39
+  ],
+  "printed_page": "२०",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
  }
 ]
