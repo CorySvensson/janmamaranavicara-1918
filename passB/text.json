@@ -935,5 +935,76 @@
    "printer's signature mark '२' at foot of page, not transcribed"
   ],
   "footnotes": []
+ },
+ {
+  "n": 68,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "स्वेदक्लेदोपकरणं गर्भहेतुरथार्तवम् । एवं शरीरमासाद्य षाट्कोशं तत्परिग्रहात् ॥",
+  "scan_page": [
+   29
+  ],
+  "printed_page": "10",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 69,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "अनपेक्ष्य निजं भावं पुमान्भावानपेक्षते ॥’",
+  "scan_page": [
+   29
+  ],
+  "printed_page": "10",
+  "uncertain": [],
+  "notes": [
+   "half-verse closing the quotation, ends with double daṇḍa"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 70,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "इति । अयमेव च अर्थो निरुक्तिकृतापि ‘उक्तपार्थिवान् अष्टौ गुणान् विद्यात्, त्रीन् मातृतः त्रीन् पितृतः’ इत्याद्युपक्रम्य उक्तः ।",
+  "scan_page": [
+   29
+  ],
+  "printed_page": "10",
+  "uncertain": [],
+  "notes": [
+   "the quoted words are set as an indented block of two lines; 'उक्तः।' printed without space before daṇḍa, normalised to one space"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 71,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "अत्रैव इदं पुंस्त्रीनपुंसक-लक्षणं प्रकृतित्रयकारणम्",
+  "scan_page": [
+   29
+  ],
+  "printed_page": "10",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 72,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "‘सोमाधिक्येन पुंजन्म सूर्याधिक्येन योषितः । साम्यात्क्लीबस्तु वातेन भेदात्स्याद्बह्वपत्यता ॥’",
+  "scan_page": [
+   29
+  ],
+  "printed_page": "10",
+  "uncertain": [
+   "'स्याद्बह्वपत्यता': the conjunct after स्या read as द्ब; ह्व clear (crop p29_dvyapatyata)"
+  ],
+  "notes": [],
+  "footnotes": []
  }
 ]
