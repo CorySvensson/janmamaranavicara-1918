@@ -2785,5 +2785,74 @@
   "uncertain": [],
   "notes": [],
   "footnotes": []
+ },
+ {
+  "n": 200,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "सिद्धलिङ्गं तदा तेषां पित्रर्थं पूजयेद्बुधः । उचितं पूजनं तत्र देवानामपि दुर्लभम् ॥",
+  "scan_page": [
+   42
+  ],
+  "printed_page": "23",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 201,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "कुलान्युद्धरते तत्र दश पूर्वापराण्यपि ।’",
+  "scan_page": [
+   42
+  ],
+  "printed_page": "23",
+  "uncertain": [],
+  "notes": [
+   "half-verse closing the quotation"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 202,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "इति । श्रीभागेशमतेऽपि",
+  "scan_page": [
+   42
+  ],
+  "printed_page": "23",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 203,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "‘विषसर्पाग्न्यपस्मारक्षुधात्यशनबन्धनैः । चण्डालोदकनिर्घातराजशासनतस्करैः ॥",
+  "scan_page": [
+   42
+  ],
+  "printed_page": "23",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 204,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "निदाघशीतशकटलूतोषितमहाव्रजैः । ब्राह्मणम्लेच्छपाषण्डनिर्मूलोड्डामरक्रमैः ॥",
+  "scan_page": [
+   42
+  ],
+  "printed_page": "23",
+  "uncertain": [
+   "'शकटलूतो': the conjunct read as टलू; the u-sign is attached to ल (crop p42_nidagha)"
+  ],
+  "notes": [],
+  "footnotes": []
  }
 ]
