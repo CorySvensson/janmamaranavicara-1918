@@ -1958,5 +1958,74 @@
   ],
   "notes": [],
   "footnotes": []
+ },
+ {
+  "n": 142,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "‘यदा सत्त्वे विवृद्धे तु प्रलयं याति देहभृत् ।’",
+  "scan_page": [
+   37
+  ],
+  "printed_page": "18",
+  "uncertain": [],
+  "notes": [
+   "half-verse quotation"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 143,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "इत्यादिना ग्रन्थेन । ता एताः शरीरावस्थाः",
+  "scan_page": [
+   37
+  ],
+  "printed_page": "18",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 144,
+  "printed_number": null,
+  "kind": "other",
+  "deva": "‘पञ्चारे चक्रे परिवर्तमाने तस्मिन्नात-स्थुर्भुवनानि विश्वा ।’",
+  "scan_page": [
+   37
+  ],
+  "printed_page": "18",
+  "uncertain": [],
+  "notes": [
+   "quoted śruti passage set indented in two lines"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 145,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "इत्यादिश्रुताबुक्ताः । अन्यत्रापि",
+  "scan_page": [
+   37
+  ],
+  "printed_page": "18",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 146,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "‘संभवो जन्म सत्ता च मृतिश्चाथ यियासुता । एताः पञ्च शरीरस्य परिणामविपत्तयः ॥’",
+  "scan_page": [
+   37
+  ],
+  "printed_page": "18",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
  }
 ]
