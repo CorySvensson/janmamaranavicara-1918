@@ -1006,5 +1006,77 @@
   ],
   "notes": [],
   "footnotes": []
+ },
+ {
+  "n": 73,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "इति । अवयवभेदोऽपि",
+  "scan_page": [
+   29
+  ],
+  "printed_page": "10",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 74,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "‘नवमे दशमे मासि प्रबलैः सूतिमारुतैः । निःसार्यते बाण इव यन्त्रच्छिद्रेण सज्वरः ॥",
+  "scan_page": [
+   29
+  ],
+  "printed_page": "10",
+  "uncertain": [
+   "'बाण': first letter read as ब; compare व of इव on the same line (crop p29_bana)"
+  ],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 75,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "तस्य षोढा शरीरं तत्षट् त्वचो धारयन्ति च । अस्थ्नां तथा षष्ट्यधिकं विनिबद्धं शतत्रयम् ॥",
+  "scan_page": [
+   29
+  ],
+  "printed_page": "10",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 76,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "स्थूलैः सह चतुःषष्टिर्दशना विंशतिर्नखाः । पाणिपादशलाकाश्च तासां स्थाने चतुष्टयम् ॥",
+  "scan_page": [
+   29
+  ],
+  "printed_page": "10",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 77,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "षष्ट्यङ्गुलीनां द्वे पार्ष्णी गुल्फेषु च चतुष्टयम् । चत्वार्यरत्निकास्थीनि जंघयोस्तावदेव तु । द्वे द्वे जानुकपोलोरुफलकांससमुद्भवे । अक्षिस्थत्रूषके श्रोणीफलके च विनिर्दिशेत् ॥",
+  "scan_page": [
+   29
+  ],
+  "printed_page": "10",
+  "uncertain": [
+   "'पार्ष्णी': reph and vowel sign over णी crowded; could be पार्ष्णीं",
+   "'अक्षिस्थत्रूषके': conjunct read as त्रू (crop p29_asthi)"
+  ],
+  "notes": [
+   "six-pāda verse: lines end । । । ॥"
+  ],
+  "footnotes": []
  }
 ]
