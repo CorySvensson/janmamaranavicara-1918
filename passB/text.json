@@ -2605,14 +2605,14 @@
   "n": 187,
   "printed_number": null,
   "kind": "verse",
-  "deva": "‘स्वस्थचेष्टाश्च ये मर्त्याः स्मरन्ति मम नारद । काष्ठपाषाणतुल्यांस्तानन्तकाले स्माराम्यहम् ॥’",
+  "deva": "‘स्वस्थचेष्टाश्च ये मर्त्याः स्मरन्ति मम नारद । काष्ठपाषाणतुल्यांस्तानन्तकाले स्मराम्यहम् ॥’",
   "scan_page": [
    41
   ],
   "printed_page": "22",
   "uncertain": [],
   "notes": [
-   "sic: printed स्माराम्यहम् (expected स्मराम्यहम्)"
+   "'स्मराम्यहम्': the स्म ligature has a right stem that is not ā (crop p41_smarami)"
   ],
   "footnotes": []
  },
