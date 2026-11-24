@@ -2932,5 +2932,75 @@
    "page ends with this verse; quotation continues on p. 21"
   ],
   "footnotes": []
+ },
+ {
+  "n": 205,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "यस्मात्पूर्वं परे न्यस्तो येनात्मा ब्रह्मणि स्वयम् । स्मरणं तु कथं तस्य प्राणान्ते समुपस्थिते ॥’",
+  "scan_page": [
+   40
+  ],
+  "printed_page": "२१",
+  "uncertain": [],
+  "notes": [
+   "page 21: running head 'श्रीमद्भट्टवामदेवाचार्यविरचितः ।', number '२१'",
+   "double daṇḍa printed closed up to 'समुपस्थिते'"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 206,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "इति ।",
+  "scan_page": [
+   40
+  ],
+  "printed_page": "२१",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 207,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "श्रीरामभट्टारकेऽपि",
+  "scan_page": [
+   40
+  ],
+  "printed_page": "२१",
+  "uncertain": [],
+  "notes": [
+   "introduces a quotation; no daṇḍa printed"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 208,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "‘तावत्क्षेत्रं तथा तीर्थं यावद्ब्रह्मणि नो विशेत् । तद्विदित्वा श्वपाकोऽपि मत्समो नात्र संशयः ॥’",
+  "scan_page": [
+   40
+  ],
+  "printed_page": "२१",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 209,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "इति ।",
+  "scan_page": [
+   40
+  ],
+  "printed_page": "२१",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
  }
 ]
