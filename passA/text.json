@@ -3729,5 +3729,21 @@
    "followed by a short rule; the rest of p. 24 is blank"
   ],
   "footnotes": []
+ },
+ {
+  "n": 259,
+  "printed_number": null,
+  "kind": "colophon",
+  "deva": "कृतिस्तत्रभवन्महामाहेश्वराचार्यवर्यश्रीमद्भट्टवामदेवस्य ॥",
+  "scan_page": [
+   44
+  ],
+  "printed_page": "२५",
+  "uncertain": [],
+  "notes": [
+   "page 25: running head 'श्रीमद्भट्टवामदेवाचार्यविरचितः ।', number '२५'; single line at the top of the page, followed by an ornamental rule",
+   "the rest of p. 25 carries the series' closing verses (numbered १-३, 'तिलकम् ॥') and a dedication line, which are the editor's/publisher's and are not transcribed (see METHOD.md)"
+  ],
+  "footnotes": []
  }
 ]
