@@ -670,5 +670,77 @@
    "half-āryā closing the quotation; the line-break hyphen after 'पदमन्त्र' is faint"
   ],
   "footnotes": []
+ },
+ {
+  "n": 49,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "इति । तदेवम् आणवीं वृत्तिम् आलम्ब्य भगवान् विचित्रैः जात्यायुर्भोगैः जरायुज-अण्डज-उद्भेदज-स्वेदजादिजातं प्रादुर्भाव-यति ।",
+  "scan_page": [
+   26
+  ],
+  "printed_page": "7",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 50,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "तत्र उपभुक्तस्य अन्नपानस्य पाकव-शात् रसरूपतया स्थितस्य रक्तमांसमेदोऽस्थि-मज्जात्मना शुक्रधातौ विश्रान्तिर्भवति, तत्र इमाः प्रजाः प्रजायन्ते ।",
+  "scan_page": [
+   26,
+   27
+  ],
+  "printed_page": "7-8",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 51,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "तथा चोक्तं सौश्रुते ‘इह खलु पाञ्चभौतिकस्य चतुर्विधस्य आहारस्य षड्रसोपेतस्य द्विविधरसवीर्यस्य अष्टविधरसवीर्यस्य अनेकप्रकारोपभुक्तस्य परिणतस्य यस्तेजोरूपः सारः सूक्ष्मः स रस इत्युच्यते, तस्य हृदयं स्थानं, स च हृदयात् चतुर्विंशतिधमनीरनुप्रविश्य ऊर्ध्वगा दश, दश च अधोगामिनीः, चतस्रः ति-र्यग्गाः, सकलं शरीरम् अहरहस्तर्पयति जीवयति धारयति वर्धयति, अदृष्टनिमित्तेन कर्मणा स खलु आप्यो रसो यकृत्प्लीहादिं प्राप्य रागमुपैति, भवन्ति वा अत्र श्लोकाः",
+  "scan_page": [
+   27
+  ],
+  "printed_page": "8",
+  "uncertain": [
+   "'यकृत्प्लीहादिं': anusvāra over दि as printed (crop p27_sausruta2)"
+  ],
+  "notes": [
+   "quoted prose passage opening with ‘ ; quotation closes after the following verses; 'वा' confirmed against व of भवन्ति (crop p27_bhavanti)"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 52,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "रञ्जितास्तेजसा त्वापः शरीरस्थेन देहिनाम् । अव्यापन्नाः प्रसन्नेन रक्तमित्येव तद्विदुः ॥",
+  "scan_page": [
+   27
+  ],
+  "printed_page": "8",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 53,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "रसादेव स्त्रियो रक्तं रजःसंज्ञं प्रवर्तते । तद्वशाद्वादशादूर्ध्वं याति पञ्चाशतिः क्षितिम् ॥",
+  "scan_page": [
+   27
+  ],
+  "printed_page": "8",
+  "uncertain": [
+   "'तद्वशाद्वादशा': the conjunct after 'शा' read as द्व; may be द्द्व; the glyph after तद्व matches श of 'दशा' (crop p27_tadvarsat)"
+  ],
+  "notes": [],
+  "footnotes": []
  }
 ]
