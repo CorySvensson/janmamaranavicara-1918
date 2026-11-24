@@ -1058,5 +1058,74 @@
    "'व्यङ्गताङ्गानां' as printed (crop passA/crops/p28_months-28.png)"
   ],
   "footnotes": []
+ },
+ {
+  "n": 75,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "तेजोऽष्टमे संचरति नवमे वेदनं भवेत् । संपूर्णदेहो दशमे मासि जन्तुः प्रजायते ॥",
+  "scan_page": [
+   28
+  ],
+  "printed_page": "९",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 76,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "जातोऽसौ वायुना स्पृष्टो योनियन्त्रप्रपीडितः । न स्मरत्युग्रसंतापमनेकभवसंभवम् ॥",
+  "scan_page": [
+   28
+  ],
+  "printed_page": "९",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 77,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "क्रमेण वृद्धिमायान्ति तस्यैते देहहेतवः । रसः स्थितिं प्रकुरुते रक्तं संजीवयत्यलम् ॥",
+  "scan_page": [
+   28
+  ],
+  "printed_page": "९",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 78,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "मांसं बृंहयति प्रायो मेदः स्नेहयति स्फुटम् । धारयन्ति तथास्थीनि मज्जान्तःसारसंश्रया ॥",
+  "scan_page": [
+   28
+  ],
+  "printed_page": "९",
+  "uncertain": [
+   "'बृंहयति': initial could be read व (वृंहयति); crop passA/crops/p28_bottom-28.png"
+  ],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 79,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "हर्षोत्कर्षकरं शुक्रं मूत्रं क्लेदविवेककृत् । वाय्वग्निसंरोधकरं पुरीषं परिकीर्तितम् ॥",
+  "scan_page": [
+   28
+  ],
+  "printed_page": "९",
+  "uncertain": [],
+  "notes": [
+   "below this verse the signature mark '२' is printed at the foot of the page (not part of the text)"
+  ],
+  "footnotes": []
  }
 ]
