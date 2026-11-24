@@ -785,5 +785,75 @@
    "sic: printed मांसेन (expected मासेन, cf. second line) (crop p27_majja)"
   ],
   "footnotes": []
+ },
+ {
+  "n": 57,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "इति । तदेवंभूते मातृपितृसंबन्धसंभूते अ-ग्नीषोमात्मके रक्तरेतसी कुसुमसमयादनन्तरं जननीजठरे रेतः कलिलीभवति, ततो बुद्बुदम्, ततः पेशी, ततो घनः यावदङ्गपरिग्रहः, अङ्ग-व्यक्तिः संविदुल्लासः सर्वाङ्गसंपत्तिरोजःसंचारः सुखदुःखसंवित्तिरिति यावत् प्रजायते ।",
+  "scan_page": [
+   27,
+   28
+  ],
+  "printed_page": "8-9",
+  "uncertain": [],
+  "notes": [
+   "'बुद्बुदम्' (crop p28_budbuda1)"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 58,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "उक्तं श्रीचिल्लाचक्रेश्वरमते",
+  "scan_page": [
+   28
+  ],
+  "printed_page": "9",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 59,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "‘सोमसूर्यरसोल्लासपरस्परनिघर्षणात् । जातवेदसि संजाते मध्यधामविकासिनि ॥",
+  "scan_page": [
+   28
+  ],
+  "printed_page": "9",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 60,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "वीरारुणपरीणामवशादङ्कुरसंभवः । एकरात्रोषितं रेतः सिक्तं कलिलतां व्रजेत् ॥",
+  "scan_page": [
+   28
+  ],
+  "printed_page": "9",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 61,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "वुद्बुदं सप्तरात्रेण पेशी मासेन जायते । द्वितीये मासि च घनस्तृतीयेऽग्निपरिग्रहः ॥",
+  "scan_page": [
+   28
+  ],
+  "printed_page": "9",
+  "uncertain": [],
+  "notes": [
+   "sic: printed वुद्बुदं with व (expected बुद्बुदं; the prose above prints बुद्बुदम्) (crop p28_budbuda2)"
+  ],
+  "footnotes": []
  }
 ]
