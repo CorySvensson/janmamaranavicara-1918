@@ -381,5 +381,171 @@
    "printed in four indented lines (pādas)"
   ],
   "footnotes": []
+ },
+ {
+  "n": 28,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "तथा",
+  "scan_page": [
+   24
+  ],
+  "printed_page": "५",
+  "uncertain": [],
+  "notes": [
+   "introduces a quotation; no daṇḍa printed; no 'इति' printed between the preceding quotation (end of p. 4) and this word"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 29,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "‘सअल उत्त पुरिपुण्ण उ सअल्लउत्त उत्तिण्ण । परि आणह अत्ताण उ परि मसिवेण समाण उ ॥’",
+  "scan_page": [
+   24
+  ],
+  "printed_page": "५",
+  "uncertain": [],
+  "notes": [
+   "vernacular (non-Sanskrit) verse printed in four indented lines; read letter by letter from crop passA/crops/p24_prakrit-24.png; 'सअल्लउत्त' printed with conjunct ल्ल"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 30,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "इति ।",
+  "scan_page": [
+   24
+  ],
+  "printed_page": "५",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 31,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "एतेषां च उक्तरूपाणां तत्त्वानां प्रमा-तृभेदे वैचित्र्यात् प्रमेयवैचित्र्यं भवति इति श्रीपूर्वशास्त्रे कथितम्, तथाहि",
+  "scan_page": [
+   24
+  ],
+  "printed_page": "५",
+  "uncertain": [],
+  "notes": [
+   "introduces a quotation; no daṇḍa printed"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 32,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "‘शक्तिमच्छक्तिभेदेन धरातत्त्वं विभिद्यते । स्वरूपसहितं तच्च विज्ञेयं दशपञ्चधा ॥",
+  "scan_page": [
+   24
+  ],
+  "printed_page": "५",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 33,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "अनेनैव विधानेन पुंस्तत्त्वात्तु कलान्तिकम् । त्रयोदशविधं ज्ञेयं रुद्रवत्प्रलयाकलः ॥",
+  "scan_page": [
+   24
+  ],
+  "printed_page": "५",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 34,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "तद्वन्मायापि विज्ञेया नवधा ज्ञानकेवलः । मन्त्राः सप्तविधास्तद्वत्पञ्चधा मन्त्रनायकाः ॥",
+  "scan_page": [
+   24
+  ],
+  "printed_page": "५",
+  "uncertain": [],
+  "notes": [
+   "'सप्त' printed with the प्त ligature that resembles स (crop passA/crops/p24_sapta-24.png)"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 35,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "त्रिधा मन्त्रेश्वरेशानाः शिवः साक्षान्न भिद्यते । यः पुनः सर्वतत्त्वानि वेत्त्येतानि यथार्थतः ॥",
+  "scan_page": [
+   24
+  ],
+  "printed_page": "५",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 36,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "स गुरुर्मत्समः प्रोक्तो मन्त्रवीर्यप्रकाशकः । दृष्टाः संभाषितास्तेन स्पृष्टाश्च प्रीतचेतसा ॥",
+  "scan_page": [
+   24
+  ],
+  "printed_page": "५",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 37,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "नराः पापैः प्रमुच्यन्ते सप्तजन्मकृतैरपि ।’",
+  "scan_page": [
+   24
+  ],
+  "printed_page": "५",
+  "uncertain": [],
+  "notes": [
+   "half-verse closing the quotation with a single daṇḍa and ’"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 38,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "इति ।",
+  "scan_page": [
+   24
+  ],
+  "printed_page": "५",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 39,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "तदेवम् अनेकावसायोऽयं तत्त्वक्रमः ।",
+  "scan_page": [
+   24
+  ],
+  "printed_page": "५",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
  }
 ]
