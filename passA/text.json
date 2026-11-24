@@ -2382,5 +2382,76 @@
   "uncertain": [],
   "notes": [],
   "footnotes": []
+ },
+ {
+  "n": 166,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "अत्र च विषयनैयत्येन विभागो व्यास-मुनिनैव कृतः ।",
+  "scan_page": [
+   37
+  ],
+  "printed_page": "१८",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 167,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "‘यदा सत्त्वे विवृद्धे तु प्रलयं याति देहभृत् ।’",
+  "scan_page": [
+   37
+  ],
+  "printed_page": "१८",
+  "uncertain": [],
+  "notes": [
+   "half-verse, single daṇḍa and ’"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 168,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "इत्यादिना ग्रन्थेन ।",
+  "scan_page": [
+   37
+  ],
+  "printed_page": "१८",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 169,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "ता एताः शरीरावस्थाः",
+  "scan_page": [
+   37
+  ],
+  "printed_page": "१८",
+  "uncertain": [],
+  "notes": [
+   "introduces a quotation; no daṇḍa printed"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 170,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "‘पञ्चारे चक्रे परिवर्तमाने तस्मिन्नात-स्थुर्भुवनानि विश्वा ।’",
+  "scan_page": [
+   37
+  ],
+  "printed_page": "१८",
+  "uncertain": [],
+  "notes": [
+   "quotation set indented in two lines with a line-break hyphen after 'तस्मिन्नात'"
+  ],
+  "footnotes": []
  }
 ]
