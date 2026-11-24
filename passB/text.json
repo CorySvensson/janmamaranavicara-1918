@@ -2379,5 +2379,48 @@
    "'सर्वे': e-sign + reph glyph with dot-like tail (crop p39_sarve)"
   ],
   "footnotes": []
+ },
+ {
+  "n": 172,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "ये च स्वभ्यस्तविज्ञानमयाः शिवमया हि ते । जीवन्मुक्ता न तेषां स्यान्मृतौ कापि विचारणा ॥’",
+  "scan_page": [
+   39
+  ],
+  "printed_page": "20",
+  "uncertain": [],
+  "notes": [
+   "'विचारणा॥' printed without space; normalised"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 173,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "इति । अत एव उक्तं श्रीनिशाटने",
+  "scan_page": [
+   39
+  ],
+  "printed_page": "20",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 174,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "‘गोदोहमिषुपातं वा नयनोन्मीलनं च वा । सम्यग्युक्तः परे तत्त्वे न भूयो जन्मभाग्भवेत् ॥",
+  "scan_page": [
+   39
+  ],
+  "printed_page": "20",
+  "uncertain": [],
+  "notes": [
+   "quotation continues on the next page"
+  ],
+  "footnotes": []
  }
 ]
