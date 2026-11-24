@@ -838,5 +838,80 @@
    "hyphens in 'अण्डज-उद्भेदज-स्वेदज' printed mid-line; the one after 'जरायुज' falls at a line end"
   ],
   "footnotes": []
+ },
+ {
+  "n": 60,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "तत्र उपभुक्तस्य अन्नपानस्य पाकव-शात् रसरूपतया स्थितस्य रक्तमांसमेदोऽस्थि-मज्जात्मना शुक्रधातौ विश्रान्तिर्भवति, तत्र इमाः प्रजाः प्रजायन्ते ।",
+  "scan_page": [
+   26,
+   27
+  ],
+  "printed_page": "७-८",
+  "uncertain": [],
+  "notes": [
+   "page 8: running head 'जन्ममरणविचारः ।', number '८'"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 61,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "तथा चोक्तं सौश्रुते",
+  "scan_page": [
+   27
+  ],
+  "printed_page": "८",
+  "uncertain": [],
+  "notes": [
+   "introduces a quotation; no daṇḍa printed"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 62,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "‘इह खलु पाञ्चभौतिकस्य चतुर्विधस्य आहारस्य षड्रसोपेतस्य द्विविधरसवीर्यस्य अष्टविधरसवीर्यस्य अनेकप्रकारोपभुक्तस्य परिणतस्य यस्तेजोरूपः सारः सूक्ष्मः स रस इत्युच्यते, तस्य हृदयं स्थानं, स च हृदयात् चतुर्विंशतिधमनीरनुप्रविश्य ऊर्ध्वगा दश, दश च अधोगामिनीः, चतस्रः ति-र्यग्गाः, सकलं शरीरम् अहरहस्तर्पयति जीवयति धारयति वर्धयति, अदृष्टनिमित्तेन कर्मणा स खलु आप्यो रसो यकृत्प्लीहादिं प्राप्य रागमुपैति, भवन्ति वा अत्र श्लोकाः",
+  "scan_page": [
+   27
+  ],
+  "printed_page": "८",
+  "uncertain": [],
+  "notes": [
+   "quoted prose; ends without daṇḍa, introducing the verses that follow inside the same quotation",
+   "'द्विविधरसवीर्यस्य अष्टविधरसवीर्यस्य' both printed with 'रस' (crops passA/crops/p27_sausruta-27.png, passA/crops/p27_vir-27.png)"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 63,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "रञ्जितास्तेजसा त्वापः शरीरस्थेन देहिनाम् । अव्यापन्नाः प्रसन्नेन रक्तमित्येव तद्विदुः ॥",
+  "scan_page": [
+   27
+  ],
+  "printed_page": "८",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 64,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "रसादेव स्त्रियो रक्तं रजःसंज्ञं प्रवर्तते । तद्वशाद्द्वादशादूर्ध्वं याति पञ्चाशतिः क्षितिम् ॥",
+  "scan_page": [
+   27
+  ],
+  "printed_page": "८",
+  "uncertain": [],
+  "notes": [
+   "'पञ्चाशतिः' as printed (crop passA/crops/p27_verses-27.png)"
+  ],
+  "footnotes": []
  }
 ]
