@@ -1326,5 +1326,72 @@
   "uncertain": [],
   "notes": [],
   "footnotes": []
+ },
+ {
+  "n": 96,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "श्लेष्मा षड्वञ्च पित्तं च चत्वारो मूत्रमेव च । वसात्रयं च द्वौ मेदो मज्जैकार्धं च मस्तके ॥",
+  "scan_page": [
+   31
+  ],
+  "printed_page": "12",
+  "uncertain": [
+   "'षड्वञ्च': second akṣara is a conjunct with ड/ट head and a subscript; read ड्व, could be ट्व or द्व; final ञ्च by comparison with पञ्च in line 2 (crop p31_slesma2)"
+  ],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 97,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "श्लेष्मौजसस्तावदेव रेतसस्तावदेव च । इत्येतदस्थिरं वर्ष्म यस्य मोक्षाय कृत्यसौ ॥’",
+  "scan_page": [
+   31
+  ],
+  "printed_page": "12",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 98,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "इति स्वस्थस्य सौम्यधातोरेवम् ।",
+  "scan_page": [
+   31
+  ],
+  "printed_page": "12",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 99,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "अन्यथा तु",
+  "scan_page": [
+   31
+  ],
+  "printed_page": "12",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 100,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "‘वैलक्षण्याच्छरीराणामस्वस्थत्वात्तथैव च । दोषधातुमलानां च परिमाणं न विद्यते ॥’",
+  "scan_page": [
+   31
+  ],
+  "printed_page": "12",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
  }
 ]
