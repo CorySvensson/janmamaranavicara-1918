@@ -1496,5 +1496,48 @@
   ],
   "notes": [],
   "footnotes": []
+ },
+ {
+  "n": 105,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "अवटुश्चैवमादीनि स्थानान्यत्र शरीरके । नवच्छिद्राणि तान्येव प्राणस्यायतनानि च ॥",
+  "scan_page": [
+   30
+  ],
+  "printed_page": "११",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 106,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "धमनीनां शते द्वे तु पञ्चपेशीशतानि च ।’",
+  "scan_page": [
+   30
+  ],
+  "printed_page": "११",
+  "uncertain": [],
+  "notes": [
+   "half-verse closing the quotation with a single daṇḍa and ’"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 107,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "इति ।",
+  "scan_page": [
+   30
+  ],
+  "printed_page": "११",
+  "uncertain": [],
+  "notes": [
+   "page ends with this word; remainder of page blank"
+  ],
+  "footnotes": []
  }
 ]
