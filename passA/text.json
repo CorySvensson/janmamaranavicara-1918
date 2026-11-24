@@ -3154,5 +3154,80 @@
     "text": "पं० १९ क० पु० मूलादर्शपुस्तके ‘कन्यकायतनं’ इत्येवंविधः पाठोऽ-संगतार्थः संदृश्यते ।"
    }
   ]
+ },
+ {
+  "n": 220,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "इति ।",
+  "scan_page": [
+   41
+  ],
+  "printed_page": "२२",
+  "uncertain": [],
+  "notes": [
+   "page 22: running head 'जन्ममरणविचारः ।', number '२२'"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 221,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "तथा",
+  "scan_page": [
+   41
+  ],
+  "printed_page": "२२",
+  "uncertain": [],
+  "notes": [
+   "introduces a quotation; no daṇḍa printed"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 222,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "‘स्वस्थचेष्टाश्च ये मर्त्याः स्मरन्ति मम नारद । काष्ठपाषाणतुल्यांस्तानन्तकाले स्मराम्यहम् ॥’",
+  "scan_page": [
+   41
+  ],
+  "printed_page": "२२",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 223,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "इत्युक्तं ।",
+  "scan_page": [
+   41
+  ],
+  "printed_page": "२२",
+  "uncertain": [],
+  "notes": [
+   "printed with anusvāra before the daṇḍa"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 224,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "न च संस्थितस्य उत्तमतया अधि-कारिणो लोकयात्राप्रसिद्धास्रुविमोचनादिपरि-देवितं कार्यम्, यथोक्तं श्रीपूर्वशासने",
+  "scan_page": [
+   41
+  ],
+  "printed_page": "२२",
+  "uncertain": [
+   "'लोकयात्राप्रसिद्धास्रुविमोचना': read as 'प्रसिद्धा' + 'स्रु' (crop passA/crops/p41_mid-41.png)"
+  ],
+  "notes": [
+   "introduces a quotation; no daṇḍa printed"
+  ],
+  "footnotes": []
  }
 ]
