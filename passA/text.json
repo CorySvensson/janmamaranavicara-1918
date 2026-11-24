@@ -1272,5 +1272,81 @@
    "introduces a quotation; no daṇḍa printed"
   ],
   "footnotes": []
+ },
+ {
+  "n": 90,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "‘नवमे दशमे मासि प्रबलैः सूतिमारुतैः । निःसार्यते बाण इव यन्त्रच्छिद्रेण सज्वरः ॥",
+  "scan_page": [
+   29
+  ],
+  "printed_page": "१०",
+  "uncertain": [],
+  "notes": [
+   "'बाण' printed with ब (crop passA/crops/p29_bana-29.png)"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 91,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "तस्य षोढा शरीरं तत्षट् त्वचो धारयन्ति च । अस्थ्नां तथा षष्ट्यधिकं विनिबद्धं शतत्रयम् ॥",
+  "scan_page": [
+   29
+  ],
+  "printed_page": "१०",
+  "uncertain": [],
+  "notes": [
+   "crop passA/crops/p29_bones1-29.png"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 92,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "स्थूलैः सह चतुःषष्टिर्दशना विंशतिर्नखाः । पाणिपादशलाकाश्च तासां स्थाने चतुष्टयम् ॥",
+  "scan_page": [
+   29
+  ],
+  "printed_page": "१०",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 93,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "षष्ट्यङ्गुलीनां द्वे पार्ष्णी गुल्फेषु च चतुष्टयम् । चत्वार्यरत्निकास्थीनि जंघयोस्तावदेव तु । द्वे द्वे जानुकपोलोरुफलकांससमुद्भवे । अक्षिस्थलूषके श्रोणीफलके च विनिर्दिशेत् ॥",
+  "scan_page": [
+   29
+  ],
+  "printed_page": "१०",
+  "uncertain": [
+   "'अक्षिस्थलूषके': the conjunct after 'स्थ' read as ल + ू; could be a different ligature (crop passA/crops/p29_aksi-29.png)",
+   "'पार्ष्णी' (crop passA/crops/p29_parsni-29.png)"
+  ],
+  "notes": [
+   "four printed lines (six pādas) with single daṇḍas after lines 1-3 and a double daṇḍa after line 4 (crop passA/crops/p29_bones2-29.png)"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 94,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "भगास्थ्येकं तथा पृष्ठे चत्वारिंशच्च पञ्च च । ग्रीवा पञ्चदशास्थीनि जत्र्वेकं च तथा हनुः ॥",
+  "scan_page": [
+   29
+  ],
+  "printed_page": "१०",
+  "uncertain": [
+   "'जत्र्वेकं': conjunct after ज read as त्र्व; alternative reading 'जन्त्वेकं' (crop passA/crops/p29_jatru-29.png)"
+  ],
+  "notes": [],
+  "footnotes": []
  }
 ]
