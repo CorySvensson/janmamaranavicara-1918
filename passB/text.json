@@ -2208,10 +2208,10 @@
    38
   ],
   "printed_page": "19",
-  "uncertain": [
-   "'पूर्वे': a dot after the e-sign may be an anusvāra (पूर्वें) (crop p38_purve)"
+  "uncertain": [],
+  "notes": [
+   "'पूर्वे': the e-sign + reph combination prints with a dot-like tail in this type (same as 'सर्वे' on scan p.39, crop p39_sarve); read as plain े (crop p38_purve)"
   ],
-  "notes": [],
   "footnotes": []
  },
  {
@@ -2239,6 +2239,73 @@
   "uncertain": [],
   "notes": [
    "sic: printed देवात्तंदेव with anusvāra over त्त (expected देवात्तदेव) (crop p38_satvata)"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 162,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "चतुर्गुणं स्वयं व्यक्ताद्देहान्ते भावितात्मनाम् । फलं सायुज्यतापूर्वं विज्ञेयं तु क्रमात्ततः ॥",
+  "scan_page": [
+   39
+  ],
+  "printed_page": "20",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 163,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "दुष्टेन्द्रियवशाच्चित्तं नृणां यत्कल्मषेरितम् । तदन्तकाले संशुद्धिं याति नारायणालये ॥’",
+  "scan_page": [
+   39
+  ],
+  "printed_page": "20",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 164,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "इति । श्रीमदमृतेशशिखायामपि",
+  "scan_page": [
+   39
+  ],
+  "printed_page": "20",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 165,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "‘ये तु तत्त्वावतीर्णानां शङ्कराज्ञानुवर्तिनाम् । स्वयंभूमुनिदेवर्षिमनुजादिभुवां गृहे ॥",
+  "scan_page": [
+   39
+  ],
+  "printed_page": "20",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 166,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "मृतास्ते तत्पुरं प्राप्य पुरेशैर्दीक्षिताः क्रमात् । मर्त्येऽवतीर्य वा नावा प्रयान्ति परमं पदम् ॥",
+  "scan_page": [
+   39
+  ],
+  "printed_page": "20",
+  "uncertain": [],
+  "notes": [
+   "'क्रमात्।' printed without space before daṇḍa; normalised"
   ],
   "footnotes": []
  }
