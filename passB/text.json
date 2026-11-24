@@ -2714,5 +2714,76 @@
   "uncertain": [],
   "notes": [],
   "footnotes": []
+ },
+ {
+  "n": 195,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "‘आसूत्रिते भागलुप्ते यथेष्टरजसान्विते । अपि मन्त्रमनाहूय मण्डले विधिचोदिते ॥",
+  "scan_page": [
+   42
+  ],
+  "printed_page": "23",
+  "uncertain": [],
+  "notes": [
+   "'भागलुप्ते': प्त ligature (crop p42_bhagalupte)"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 196,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "संनिधानं प्रकुर्वन्ति मन्त्राणां सप्तकोटयः । किं पुनः कौलिकाम्नायस्तत्राहूय प्रपूजितः ॥",
+  "scan_page": [
+   42
+  ],
+  "printed_page": "23",
+  "uncertain": [],
+  "notes": [
+   "'सप्त': second glyph differs from the preceding स and is the प्त ligature (crop p42_saptakotayah)"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 197,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "समुद्दिश्य पितॄन्भद्रे तदानन्त्याय कल्पते ॥’",
+  "scan_page": [
+   42
+  ],
+  "printed_page": "23",
+  "uncertain": [],
+  "notes": [
+   "half-verse closing the quotation with double daṇḍa"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 198,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "इति । श्रीप्रचण्डभैरवेऽपि उक्तम्",
+  "scan_page": [
+   42
+  ],
+  "printed_page": "23",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 199,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "‘तनुवित्ताश्च ये मर्त्या गुरुमन्त्रपरायणाः । विशेषेण महायागपूजनं प्रति न क्षमाः ॥",
+  "scan_page": [
+   42
+  ],
+  "printed_page": "23",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
  }
 ]
