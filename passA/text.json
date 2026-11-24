@@ -1421,5 +1421,80 @@
    "introduces a quotation; no daṇḍa printed"
   ],
   "footnotes": []
+ },
+ {
+  "n": 100,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "‘वसावपावहननं नाभिक्लोमयकृत्प्लिहा । क्षुद्रान्त्रवृक्कशको वस्तिः पुरीषापान एव च ॥",
+  "scan_page": [
+   30
+  ],
+  "printed_page": "११",
+  "uncertain": [
+   "'वृक्कशको': conjunct read as क्क followed by श; letters between 'वृ' and 'को' not certain (crop passA/crops/p30_vrkka-30.png)"
+  ],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 101,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "आमाशयोऽथ हृदयं स्थूलान्त्रं गुदमेव च । उत्तरौ च गुदौ कोष्ठौ विस्तारोऽयमुदाहृतः ॥",
+  "scan_page": [
+   30
+  ],
+  "printed_page": "११",
+  "uncertain": [],
+  "notes": [
+   "crop passA/crops/p30_vasa-30.png"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 102,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "कनीनिके साक्षिकूटे शष्कुली कर्णपुत्रिके । गण्डौ शङ्खौ भ्रुवौ कष्टवेष्टावोष्ठौ कुकुन्दरे ॥",
+  "scan_page": [
+   30
+  ],
+  "printed_page": "११",
+  "uncertain": [],
+  "notes": [
+   "crop passA/crops/p30_sthana-30.png"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 103,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "वङ्क्षणौ वृषणौ वृक्कौ श्लेष्मसंघातिकौ स्तनौ । उपजिह्वास्फिजौ जिह्वाजंघे चोरू च पिण्डिके ॥",
+  "scan_page": [
+   30
+  ],
+  "printed_page": "११",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 104,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "तालूदरवस्तिशीर्षे चिवुके गलशुण्डिके । अक्षिपक्ष्मचतुष्कं च पद्धस्तहृदयानि तु ॥",
+  "scan_page": [
+   30
+  ],
+  "printed_page": "११",
+  "uncertain": [
+   "'तालूदर': the sign under ल is unclear; alternatives 'तालुदर' or 'ताल्वदर' (crop passA/crops/p30_talu-30.png)",
+   "'चिवुके' printed with व (no inner diagonal); alternative ब",
+   "'पद्धस्त': conjunct under द read as ध; alternative भ ('पद्भस्त')"
+  ],
+  "notes": [],
+  "footnotes": []
  }
 ]
