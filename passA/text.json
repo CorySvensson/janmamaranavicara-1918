@@ -2651,5 +2651,48 @@
   "uncertain": [],
   "notes": [],
   "footnotes": []
+ },
+ {
+  "n": 185,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "इत्येवमन्तेन ग्रन्थेन ।",
+  "scan_page": [
+   38
+  ],
+  "printed_page": "१९",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 186,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "यद्वा क्वापि परमेश्वराय-तने शरीरम् अतिवाह्य पूर्वे विधौ क्रमेण पर-मेश्वरीभवति, तदुक्तं श्रीसात्त्वतायाम्",
+  "scan_page": [
+   38
+  ],
+  "printed_page": "१९",
+  "uncertain": [],
+  "notes": [
+   "introduces a quotation; no daṇḍa printed"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 187,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "‘प्रासादद्वारदेशाच्च यत्र शङ्खध्वनिश्चरन् । प्रयाति सर्वतो दिक्षु तत्क्षेत्रं वैष्णवं मतम् ॥",
+  "scan_page": [
+   38
+  ],
+  "printed_page": "१९",
+  "uncertain": [],
+  "notes": [
+   "crop passA/crops/p38_satvata-38.png"
+  ],
+  "footnotes": []
  }
 ]
