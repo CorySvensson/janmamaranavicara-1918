@@ -2310,5 +2310,77 @@
    "abbreviated re-quotation: the rest of the line is printed as a row of dots (about ten), followed by a single daṇḍa and ’"
   ],
   "footnotes": []
+ },
+ {
+  "n": 161,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "इत्यादि प्रवृत्तं, अत एव भूतभविष्यदर्थहिता-र्थवादिनः स्मरन्निति शब्दप्रत्ययस्य यथार्थः प्र-योगः स्यात्, एतदेव च वितत्य श्रीतन्त्रालोके प्रतिपादितम्",
+  "scan_page": [
+   36,
+   37
+  ],
+  "printed_page": "१७-१८",
+  "uncertain": [],
+  "notes": [
+   "below the last line of p. 17 the signature mark '३' is printed (not part of the text)",
+   "page 18: running head 'जन्ममरणविचारः ।', number '१८'",
+   "introduces a quotation; no daṇḍa printed"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 162,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "‘मृतिभोगः समस्तोऽयं मर्मच्छिन्मूढताक्षगः । तत्रेन्द्रियाणां संमोहः श्वासायासपरीतता ॥",
+  "scan_page": [
+   37
+  ],
+  "printed_page": "१८",
+  "uncertain": [],
+  "notes": [
+   "quoted verses set in smaller type"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 163,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "यस्त्वसौ क्षण एवैकश्चरमः प्राणनात्मकः । सा देहत्यागकालांशकला प्राणवियोगिनी ॥",
+  "scan_page": [
+   37
+  ],
+  "printed_page": "१८",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 164,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "तस्यां यदेव स्मरति प्राक्संस्कारप्रबोधतः । तदेव रूपमभ्येति सुखदुःखविमोहितम् ॥’",
+  "scan_page": [
+   37
+  ],
+  "printed_page": "१८",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 165,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "इति ।",
+  "scan_page": [
+   37
+  ],
+  "printed_page": "१८",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
  }
 ]
