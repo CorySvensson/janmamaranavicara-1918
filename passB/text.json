@@ -1,0 +1,182 @@
+[
+ {
+  "n": 1,
+  "printed_number": null,
+  "kind": "heading",
+  "deva": "ॐ नमः शिवायामृतवपुषे ।",
+  "scan_page": [
+   20
+  ],
+  "printed_page": "1",
+  "uncertain": [],
+  "notes": [
+   "invocation line at head of page"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 2,
+  "printed_number": null,
+  "kind": "heading",
+  "deva": "अथ जन्ममरणविचारग्रन्थः ।",
+  "scan_page": [
+   20
+  ],
+  "printed_page": "1",
+  "uncertain": [],
+  "notes": [
+   "'अथ' on its own line above the title in large type"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 3,
+  "printed_number": null,
+  "kind": "heading",
+  "deva": "श्रीमद्भट्टवामदेवाचार्यविरचितः ।",
+  "scan_page": [
+   20
+  ],
+  "printed_page": "1",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 4,
+  "printed_number": "1",
+  "kind": "verse",
+  "deva": "सान्द्रोद्रेकक्षुभितमभितः स्वान्तमन्तर्नियम्य प्रायो धत्ते नवनवरसोल्लेखमानन्दकन्दम् । भूयो भूयः प्रलयविभवोद्दामदुःखान्तरायो योऽसावन्तर्जयति हृदये कोऽपि संविद्विकासः १",
+  "scan_page": [
+   20
+  ],
+  "printed_page": "1",
+  "uncertain": [],
+  "notes": [
+   "opening benedictory verse of the work; numeral १ printed without double daṇḍa; rule follows"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 5,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "इह खलु निखिलजगदात्मा सर्वोत्तीर्णश्च सर्वमयश्च विकल्पासंकुचितसंवित्प्रकाशरूपः, अनवच्छिन्नचिदानन्दविश्रान्तः प्रसरदविरल-विचित्रपञ्चवाहवाहवाहिनीमहोदधिः, निराति-शयस्वातन्त्र्यसीमनि प्रगल्भमानः सर्वशक्तिख-चित एक एव अस्ति संविदात्मा महेश्वरः ।",
+  "scan_page": [
+   20
+  ],
+  "printed_page": "1",
+  "uncertain": [],
+  "notes": [
+   "'पञ्चवाहवाहवाहिनी' transcribed as printed (crop p20_vaha)"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 6,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "तस्य प्रकाशरूपता चिच्छक्तिः, स्वातन्त्र्यम् आन-न्दशक्तिः, तच्चमत्कारः इच्छाशक्तिः, आमर्शा-त्मकता ज्ञानशक्तिः, सर्वाकारयोगित्वं क्रिया-शक्तिः इति ।",
+  "scan_page": [
+   20,
+   21
+  ],
+  "printed_page": "1-2",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 7,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "इत्थं सर्वशक्तियोगेऽपि आ-भिमुख्याभिः शक्तिभिरुपचर्यते, स च भग-वान् स्वातन्त्र्यशक्तिमहिम्ना स्वात्मानं संकुचि-तमिव आभासयन् ‘अणुः’ इति उच्यते । यथोक्तम्",
+  "scan_page": [
+   21
+  ],
+  "printed_page": "2",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 8,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "‘व्यापको हि शिवः स्वेच्छाक्लृप्तसंकोचमुद्रणात् । विचित्रफलकर्मौघवशात्तत्तच्छरीरभाक् ॥’",
+  "scan_page": [
+   21
+  ],
+  "printed_page": "2",
+  "uncertain": [],
+  "notes": [
+   "ligature after क्लृ read as प्त by comparison with स of the following संको (crop p21_klpta)"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 9,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "इति, निजस्वरूपगोपनकेलिलोलम् एवं माहे-शशक्तिपरिस्पन्दं प्रवरगुरवः प्रतिपेदिरे । तथा च आहुः",
+  "scan_page": [
+   21
+  ],
+  "printed_page": "2",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 10,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "‘अतिदुर्घटकारित्वात्स्वाच्छन्द्यान्निर्मलादसौ । स्वात्मप्रच्छादनक्रीडापण्डितः परमेश्वरः ॥",
+  "scan_page": [
+   21
+  ],
+  "printed_page": "2",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 11,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "अनावृते स्वरूपेऽपि यदात्माच्छादनं विभोः । सैवाविद्या यतो भेद एतावान्विश्ववृत्तिकः ॥’",
+  "scan_page": [
+   21
+  ],
+  "printed_page": "2",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 12,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "इति । न च एतावता भगवतो देशकालाका-रोपाधिविरहितनिरतिशयानन्दपरिस्पन्दात्म-कस्य काचिदपि क्षतिः प्रत्युत परममहिम्नः परिपुष्टिरित्युक्तम् ।",
+  "scan_page": [
+   21
+  ],
+  "printed_page": "2",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 13,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "‘अस्थास्यदेकरूपेण वपुषा चेन्महेश्वरः । महेश्वरत्वं संवित्त्वं तदत्यक्ष्यद्घटादिवत् ॥’",
+  "scan_page": [
+   21
+  ],
+  "printed_page": "2",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ }
+]
