@@ -742,5 +742,48 @@
   ],
   "notes": [],
   "footnotes": []
+ },
+ {
+  "n": 54,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "आर्तवं शोणितम् आग्नेयम्–अग्नीषोमीयत्वात् गर्भस्य ।",
+  "scan_page": [
+   27
+  ],
+  "printed_page": "8",
+  "uncertain": [],
+  "notes": [
+   "prose line inside the quotation, set flush left between verses (crop p27_agneyam)"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 55,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "रसाद्रक्तं ततो मांसं मांसान्मेदश्च जायते । मेदसोऽस्थि ततो मज्जा मज्जातः शुक्रसंभवः ॥",
+  "scan_page": [
+   27
+  ],
+  "printed_page": "8",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 56,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "एवं मांसेन शुक्रत्वं रसो याति यथाक्रमम् । स्त्रीणां तथैव मासेन भवेदार्तवसंभवः ॥’",
+  "scan_page": [
+   27
+  ],
+  "printed_page": "8",
+  "uncertain": [],
+  "notes": [
+   "sic: printed मांसेन (expected मासेन, cf. second line) (crop p27_majja)"
+  ],
+  "footnotes": []
  }
 ]
