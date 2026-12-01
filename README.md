@@ -28,6 +28,7 @@ The git history of this repository is part of the evidence: every transcription 
 ## Limits
 - Both passes were made by the same AI system (Claude, an Anthropic model), run as two separate sessions without access to each other's output, under the author's direction. Independence is procedural: an outside human proofreader is the condition for version 1.0.
 - The comparison found two readings and one rendering where both passes were wrong, and the cross-check one more (a dropped repha) (`compare/CROSSCHECK.md`). They are fixed, with crops. Units 113 (a stacked letter read as व, probably a misprint for प), 129 and 188 are flagged for the proofreader.
+- A machine OCR comparison (Surya, an open-source OCR program) was used only to point to unexpected letters, which were then re-read on the page; see `CHANGELOG.md`.
 - Third-party e-text readings are not reproduced; only our own decisions are recorded.
 
 ## Report a correction
