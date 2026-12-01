@@ -59,6 +59,7 @@ for r in text_rows:
     if re.search(r'\bsic\b', r['evidence']):
         note = f"sic: '{new}' as printed; " + note
     u['notes'] = list(u.get('notes') or []) + [note]
+    u.setdefault('settled', []).append(r['id'])   # every decision taken on this unit
 
 est = [units[k] for k in sorted(units)]
 

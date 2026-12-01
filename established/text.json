@@ -72,7 +72,10 @@
   "notes": [
    "compare d001: page reads 'निरति-शयस्वातन्त्र्यसीमनि' (pass A 'निरति-शयस्वातन्त्र्यसीमनि', pass B 'निराति-शयस्वातन्त्र्यसीमनि'; decision A); p.20 line-end 'निरति-': र carries no ā-stroke (only the i-sign of ति follows)"
   ],
-  "footnotes": []
+  "footnotes": [],
+  "settled": [
+   "d001"
+  ]
  },
  {
   "n": 6,
@@ -920,7 +923,10 @@
    "'पञ्चाशतिः' as printed (crop passA/crops/p27_verses-27.png)",
    "compare d002: page reads 'तद्वशाद्वादशादूर्ध्वं' (pass A 'तद्वशाद्द्वादशादूर्ध्वं', pass B 'तद्वशाद्वादशादूर्ध्वं'; decision B); p.27: after शा one द्व ligature of same height and form as तद्व and certain द्वि (द्विविध, same page), not a three-tier द्द्व; printed 'तद्वशाद्वादशा': द्व for द्द्व, an ordinary optional spelling (Pāṇini 8.4.65), not a misprint"
   ],
-  "footnotes": []
+  "footnotes": [],
+  "settled": [
+   "d002"
+  ]
  },
  {
   "n": 65,
@@ -1341,7 +1347,10 @@
    "four printed lines (six pādas) with single daṇḍas after lines 1-3 and a double daṇḍa after line 4 (crop passA/crops/p29_bones2-29.png)",
    "compare d003: page reads 'अक्षिस्थलूषके' (pass A 'अक्षिस्थलूषके', pass B 'अक्षिस्थत्रूषके'; decision A); p.29: after स्थ the glyph is ल (C-curve with tail, as certain ल in शलाका same page) with ू hanging from its right hook; not त्र (certain त्र in शतत्रयम् same page is angular); reads 'अक्षिस्थलूषके'"
   ],
-  "footnotes": []
+  "footnotes": [],
+  "settled": [
+   "d003"
+  ]
  },
  {
   "n": 94,
@@ -1374,7 +1383,10 @@
    "page 11: running head 'श्रीमद्भट्टवामदेवाचार्यविरचितः ।', number '११'",
    "sic: 'सार्धमर्वुदे' as printed; compare d004: page reads 'सार्धमर्वुदे' (pass A 'सार्धमर्वुदे', pass B 'सार्धमर्बुदे'; decision A); p.30: र्वु has a single oval counter like certain व (वसा, p.30), not the stroke-divided ब of बाण/प्रबलैः (p.29); printed 'मर्वुदे' (sic, for मर्बुदे)"
   ],
-  "footnotes": []
+  "footnotes": [],
+  "settled": [
+   "d004"
+  ]
  },
  {
   "n": 96,
@@ -1391,7 +1403,10 @@
   "notes": [
    "sic: 'शङ्खकौ' as printed; compare d005: page reads 'शङ्खकौ' (pass A 'शङ्खकौ', pass B 'शङ्खौ'; decision A); p.30: ङ्ख (with ङ dot) is followed by a full क (left loop, stem, right leg, as certain क in कपालानि) carrying ौ; the certain 'शङ्खौ' later on the same page has no क; printed 'शङ्खकौ' (sic)"
   ],
-  "footnotes": []
+  "footnotes": [],
+  "settled": [
+   "d005"
+  ]
  },
  {
   "n": 97,
@@ -1509,7 +1524,10 @@
   "notes": [
    "sic: 'चिवुके' as printed; compare d006: page reads 'चिवुके' (pass A 'चिवुके', pass B 'चिबुके'; decision A); p.30: वु has the single oval counter of व (cf. वसा p.30), not ब (cf. बाण, p.29); printed 'चिवुके' (sic, for चिबुके)"
   ],
-  "footnotes": []
+  "footnotes": [],
+  "settled": [
+   "d006"
+  ]
  },
  {
   "n": 105,
@@ -1644,6 +1662,9 @@
    "[X] X02: NO CHANGE, flag only: ट with a small closed letter stacked beneath, read as व. Probably a misprint for षट्पञ्च: the verse lists bodily fluids in a falling series of measures (śleṣman 6, pitta 5, mūtra 4, vasā 3, medas 2, majjā 1, the brain ½), as in Carakasaṃhitā, Śārīrasthāna 7.15 (ṣaṭ śleṣmaṇaḥ, pañca pittasya, catvāro mūtrasya ...), and षट्पञ्च is printed clearly on the same page (d007). A cramped stacked प is not excluded at this resolution: proofreader first."
   ],
   "footnotes": [],
+  "settled": [
+   "d007"
+  ],
   "decisions": [
    "X02"
   ]
@@ -2076,7 +2097,10 @@
   "notes": [
    "sic: 'षडिर्भावविकारैर्जरारोगादिभिः' as printed; compare d008: page reads 'षडिर्भावविकारैर्जरारोगादिभिः' (pass A 'षड्भिर्भावविकारैर्जरारोगादिभिः', pass B 'षडभिर्भावविकारैर्जरारोगादिभिः'; decision other: षडिर्भावविकारैर्जरारोगादिभिः); p.34: ष, then an i-sign whose hook covers a plain ड (same ड as in षडध्व above), then a single भ with repha on its ā (र्भा), then वविकारै; only one भ is printed: 'षडिर्भाव...' (sic, for षड्भिर्भाव...); both passes wrong"
   ],
-  "footnotes": []
+  "footnotes": [],
+  "settled": [
+   "d008"
+  ]
  },
  {
   "n": 144,
@@ -2170,7 +2194,10 @@
   "notes": [
    "compare d009: page reads 'व्रीहिसंतानसाधर्म्यादवच्छिन्नसमुद्भवः' (pass A 'व्रीहिसंतानसाधर्म्यादवच्छिन्नसमुद्भवः', pass B 'व्रीहिसंतानसाधर्म्यादविच्छिन्नसमुद्भवः'; decision A); p.35: द् is followed by व with no i-sign stem before it; the only i-sign stem stands after व and its hook covers च्छ (च्छि); reads 'दवच्छिन्न'"
   ],
-  "footnotes": []
+  "footnotes": [],
+  "settled": [
+   "d009"
+  ]
  },
  {
   "n": 150,
@@ -2337,7 +2364,10 @@
    "abbreviated re-quotation: the rest of the line is printed as a row of dots (about ten), followed by a single daṇḍa and ’",
    "compare d010: page reads '............' (pass A '..........', pass B '…………'; decision other: ............); p.36: the abbreviated line has 12 raised dots (three groups of four) between भावम् and ।’; recorded as 12 full stops"
   ],
-  "footnotes": []
+  "footnotes": [],
+  "settled": [
+   "d010"
+  ]
  },
  {
   "n": 161,
@@ -2707,7 +2737,10 @@
    "introduces a quotation; no daṇḍa printed",
    "compare d011: page reads 'श्रीसात्त्वतायाम्' (pass A 'श्रीसात्त्वतायाम्', pass B 'श्रीसात्वतायाम्'; decision A); p.38: after सा the glyph hangs from the headline with a long down-left tail before व, the same त्त form as certain तत्त्व (p.26 भुवनतत्त्व) and सत्त्वे (p.37), not the small half-त of इत्या (p.37) or चत्वा (p.30); reads 'सात्त्वता'"
   ],
-  "footnotes": []
+  "footnotes": [],
+  "settled": [
+   "d011"
+  ]
  },
  {
   "n": 187,
@@ -2741,6 +2774,9 @@
    "[X] X04: CHANGED 2026-11-25 to the printed मुनिप्रणीताद्विगुणं, as X03: द्व for द्द्व, an ordinary optional spelling (Pāṇini 8.4.65), not a misprint. Proofreader first. Found with the same OCR comparison; the author, not blind, agrees."
   ],
   "footnotes": [],
+  "settled": [
+   "d012"
+  ],
   "decisions": [
    "X04"
   ]
@@ -3054,7 +3090,10 @@
    "introduces a quotation; no daṇḍa printed",
    "sic: 'भेगिपतिनापि' as printed; compare d013: page reads 'भेगिपतिनापि' (pass A 'भोगिपतिनापि', pass B 'भेगिपतिनापि'; decision B); p.40: भ carries the e-sign directly on its own stem with no separate ā-stroke; the next stem is the i-sign of गि; certain भो in भोगोपदान (p.34) has a separate ā-stroke under the e-sign; printed 'भेगिपतिनापि' (sic)"
   ],
-  "footnotes": []
+  "footnotes": [],
+  "settled": [
+   "d013"
+  ]
  },
  {
   "n": 211,
@@ -3564,7 +3603,11 @@
    "compare d014: page reads 'निदाघशीतशकटलूतोषितमहाव्रजैः' (pass A 'निदाघशीतशकटल्लूतोषितमहाव्रजैः', pass B 'निदाघशीतशकटलूतोषितमहाव्रजैः'; decision B); p.42: after ट one ल (single C-curve) with ू hanging from its right hook, the same glyph as certain लू in तालूदर (p.30) and as d003; certain ल्ल in त्रिंशल्लक्षाणि (p.31) has two stacked C-curves; reads 'शकटलूतो'",
    "compare d015: page reads 'ब्राह्मणम्लेच्छपाषण्डनिर्मूलोड्डामरक्रमैः' (pass A 'ब्राह्मणम्लेच्छपाषण्डनिर्मूलोड्डामरकर्मैः', pass B 'ब्राह्मणम्लेच्छपाषण्डनिर्मूलोड्डामरक्रमैः'; decision B); p.42: after र the glyph is क्र (same form as certain क्र in क्रमेण, p.34), and the mark over मै is the plain ai-sign (identical to जै of व्रजैः on the line above), with no repha (cf. repha of निर्मू in the same word); reads 'रक्रमैः'"
   ],
-  "footnotes": []
+  "footnotes": [],
+  "settled": [
+   "d014",
+   "d015"
+  ]
  },
  {
   "n": 245,
@@ -3708,7 +3751,10 @@
    "mālinī verse in four staggered lines with a line-break hyphen after 'निधाना'",
    "compare d016: page reads 'पिबत' (pass A 'पिवत', pass B 'पिबत'; decision B); p.43: the letter after पि has the diagonal inner stroke with a small lower-left counter of certain ब (बाण, प्रबलैः p.29; संब p.43), not the flat oval counter of certain व (वः same line; वसा p.30); reads 'पिबत'"
   ],
-  "footnotes": []
+  "footnotes": [],
+  "settled": [
+   "d016"
+  ]
  },
  {
   "n": 255,
@@ -3754,7 +3800,10 @@
    "printed in four staggered lines, indented further than the preceding verse",
    "compare d017: page reads 'बत बत' (pass A 'बत बत', pass B 'वत वत'; decision A); p.43: both initials have the diagonal inner stroke and lower-left counter of certain ब (बाण, प्रबलैः p.29; संब p.43), not the flat oval counter of व (वः p.43); reads 'बत बत'"
   ],
-  "footnotes": []
+  "footnotes": [],
+  "settled": [
+   "d017"
+  ]
  },
  {
   "n": 258,
