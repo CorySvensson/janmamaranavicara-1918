@@ -7,9 +7,9 @@
 **By:** Cory Svensson, computer engineer and independent researcher. Contact: C.J.Svensson@proton.me. ORCID: https://orcid.org/0009-0007-1628-6065.
 
 ## What this is
-A letter-by-letter transcription of the Janmamaraṇavicāra of Bhaṭṭa Vāmadeva, as printed in Kashmir Series of Texts and Studies XIX (Srinagar, printed at Bombay, 1918), edited by Mukund Rām Shāstrī (died 1921). The print is in the public domain.
+A letter-by-letter transcription of the Janmamaraṇavicāra of Bhaṭṭa Vāmadeva, as printed in Kashmir Series of Texts and Studies XIX (Srinagar, printed at Bombay, 1918), edited by Mukunda Rāma Śāstrī (1860-1921, per the Deutsche Nationalbibliothek authority record GND 1130592227; the title page spells the name Mukund Rām Shāstrī). The print is in the public domain.
 
-It records what is printed: misprints are kept and marked *sic* in the notes with the expected form; the editor's two footnotes (manuscript readings) are kept in `established/text.json`, and a vernacular (Apabhraṃśa) verse is kept as printed. It is not a translation and not a critical edition.
+It records what is printed: misprints are kept and marked *sic* in the notes with the expected form; the editor's two footnotes (readings of a manuscript he calls क० पु०, "the Ka manuscript") are kept in `established/text.json`, and a vernacular verse (unit 29, scan p. 24; Apabhraṃśa or a related vernacular, not checked by a specialist) is kept as printed. It is not a translation and not a critical edition.
 
 The git history of this repository is part of the evidence: every transcription step was committed as it was made (rules in `PROTOCOL.md`, fixed before the first transcription commit).
 
@@ -27,7 +27,7 @@ The git history of this repository is part of the evidence: every transcription 
 
 ## Limits
 - Both passes were made by the same AI system (Claude, an Anthropic model), run as two separate sessions without access to each other's output, under the author's direction. Independence is procedural: an outside human proofreader is the condition for version 1.0.
-- The comparison found three places where both passes were wrong and the cross-check one more (a dropped repha) (`compare/CROSSCHECK.md`). They are fixed, with crops. Unit 113 is flagged for the proofreader (a stacked letter read as व; see `compare/CROSSCHECK.md`).
+- The comparison found two readings and one rendering where both passes were wrong, and the cross-check one more (a dropped repha) (`compare/CROSSCHECK.md`). They are fixed, with crops. Units 113 (a stacked letter read as व, probably a misprint for प), 129 and 188 are flagged for the proofreader.
 - Third-party e-text readings are not reproduced; only our own decisions are recorded.
 
 ## Report a correction
