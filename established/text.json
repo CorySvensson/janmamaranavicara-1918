@@ -109,6 +109,9 @@
   "footnotes": [],
   "decisions": [
    "X01"
+  ],
+  "settled": [
+   "X01"
   ]
  },
  {
@@ -921,7 +924,7 @@
   "uncertain": [],
   "notes": [
    "'पञ्चाशतिः' as printed (crop passA/crops/p27_verses-27.png)",
-   "compare d002: page reads 'तद्वशाद्वादशादूर्ध्वं' (pass A 'तद्वशाद्द्वादशादूर्ध्वं', pass B 'तद्वशाद्वादशादूर्ध्वं'; decision B); p.27: after शा one द्व ligature of same height and form as तद्व and certain द्वि (द्विविध, same page), not a three-tier द्द्व; printed 'तद्वशाद्वादशा': द्व for द्द्व, an ordinary optional spelling (Pāṇini 8.4.65), not a misprint"
+   "compare d002: page reads 'तद्वशाद्वादशादूर्ध्वं' (pass A 'तद्वशाद्द्वादशादूर्ध्वं', pass B 'तद्वशाद्वादशादूर्ध्वं'; decision B); p.27: after शा one द्व ligature of same height and form as तद्व and certain द्वि (द्विविध, same page), not a three-tier द्द्व; printed 'तद्वशाद्वादशा': द्व for द्द्व, an ordinary simplified spelling, common in prints and manuscripts, not a misprint"
   ],
   "footnotes": [],
   "settled": [
@@ -1663,7 +1666,8 @@
   ],
   "footnotes": [],
   "settled": [
-   "d007"
+   "d007",
+   "X02"
   ],
   "decisions": [
    "X02"
@@ -1888,10 +1892,13 @@
    "'तदन्तर्' printed with virāma on र before a space (crop passA/crops/p32_nadi-32.png)",
    "page 14: running head 'जन्ममरणविचारः ।', number '१४'",
    "introduces a quotation; no daṇḍa printed",
-   "[X] X03: CHANGED 2026-11-25 to the printed तद्वारेण, following the d002 reading of the same type: the print writes द्व for द्द्व, an ordinary optional spelling (Pāṇini 8.4.65), not a misprint. The conjunct after त is two-tiered, the same height and form as the द्व of unit 64 (d002) and the certain द्वि of द्विविध (p. 27). The scan is 96 ppi: proofreader first. Found with a machine OCR comparison (Surya, an open-source OCR program) used as a pointer; the author, not blind to the earlier reading, agrees."
+   "[X] X03: CHANGED 2026-11-25 to the printed तद्वारेण, following the d002 reading of the same type: the print writes द्व for द्द्व, an ordinary simplified spelling, common in prints and manuscripts, not a misprint. The conjunct after त is two-tiered, the same height and form as the द्व of unit 64 (d002) and the certain द्वि of द्विविध (p. 27). The scan is 96 ppi: proofreader first. Found with a machine OCR comparison (Surya, an open-source OCR program) used as a pointer; the author, not blind to the earlier reading, agrees."
   ],
   "footnotes": [],
   "decisions": [
+   "X03"
+  ],
+  "settled": [
    "X03"
   ]
  },
@@ -2771,11 +2778,12 @@
   ],
   "notes": [
    "sic: 'सिद्धावतारिताद्देवात्तंदेव' as printed; compare d012: page reads 'सिद्धावतारिताद्देवात्तंदेव' (pass A 'सिद्धावतारिताद्देवात्तदेव', pass B 'सिद्धावतारिताद्देवात्तंदेव'; decision B); p.38: a free-standing round dot stands above त्त, left of and separate from the e-sign of दे, shaped like the anusvāra of शिवं (same page); no repha is in play (cf. joined repha + e-sign of पूर्वे, same page); printed 'देवात्तंदेव' (sic)",
-   "[X] X04: CHANGED 2026-11-25 to the printed मुनिप्रणीताद्विगुणं, as X03: द्व for द्द्व, an ordinary optional spelling (Pāṇini 8.4.65), not a misprint. Proofreader first. Found with the same OCR comparison; the author, not blind, agrees."
+   "[X] X04: CHANGED 2026-11-25 to the printed मुनिप्रणीताद्विगुणं, as X03: द्व for द्द्व, an ordinary simplified spelling, common in prints and manuscripts, not a misprint. Proofreader first. Found with the same OCR comparison; the author, not blind, agrees."
   ],
   "footnotes": [],
   "settled": [
-   "d012"
+   "d012",
+   "X04"
   ],
   "decisions": [
    "X04"

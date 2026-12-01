@@ -13,6 +13,7 @@ for x in rows:
     if any(x['id'] in d for d in r.get('decisions', [])): continue   # idempotent
     r['deva'] = r['deva'].replace(x['established'], x['corrected_to'])
     r.setdefault('decisions', []).append(x['id'])
+    r.setdefault('settled', []).append(x['id'])
     r.setdefault('notes', []).append(f"[X] {x['id']}: {x['page_shows']}")
 json.dump(recs, open('established/text.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 print('applied', len(rows))
